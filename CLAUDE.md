@@ -6,7 +6,7 @@ Keep it short and current. The full step-by-step plan is in `PLAN.md`. A record 
 
 ## The project
 
-History Maps is a travel app for people who love history. Each map shows the history of one place: points, lines and polygons for places and events, shown in two modes. **Exploration mode** (the default) shows every feature. **Chronology mode** adds a time slider that steps through chosen years and a story pane that tells the history for the selected year. Both modes have popups with text and photos when a feature is clicked, an itinerary that visitors build from the popups, and a basemap switcher. A start page lists all the maps.
+History Maps is a travel app for people who love history. Each map shows the history of one place: points, lines and polygons for places and events, shown in two modes. **Exploration mode** (the default) shows every feature. **Chronology mode** adds a time slider that steps through chosen years and a story pane that tells the history for the selected year. Both modes have popups with text and photos when a feature is clicked, a **Listen** button that reads the popup aloud, an itinerary that visitors build from the popups, and a basemap switcher. A start page lists all the maps.
 
 - **Team:** two brothers on separate computers. `PLAN.md` calls them Person A and Person B.
   - **Person A** owns the repository, builds the Prague map (`public/maps/prague/`) and leads the shared app.
