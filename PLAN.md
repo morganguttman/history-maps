@@ -1,6 +1,6 @@
 # History Maps: Project Plan
 
-**Repository:** `history-maps` · **Last updated:** 21 December 2026
+**Repository:** `history-maps` · **Last updated:** 24 December 2026
 
 This is the one plan for the whole project, and both of you follow it. It lives in the repository as `PLAN.md`. The copy on the `main` branch in GitHub is always the current one.
 
@@ -46,7 +46,7 @@ A travel app for people who love history. A visitor opens the app, picks a place
   - **Exploration mode** (when the map opens): every feature is on the map, ready to click and explore. There is no time slider and no story pane
   - **Chronology mode** (a button turns it on and off): a **time slider** appears at the bottom and a **story pane** opens at the side. The slider steps through a chosen series of years, and features appear and disappear as you move it. The pane tells the history as a narrative and follows the slider: choose 1344 and it describes what happened in 1344, while St Vitus Cathedral appears on the map
   - At each step, the map **flies to the place the story is about**, at a zoom and angle you set for that step. It never locks there: visitors can pan and zoom freely, and returning to the step brings its view back
-- Opens a **popup** when you click a feature, in either mode, with text about that place, sources, visiting tips and historical or modern photos. Popups open only when you click. The slider never opens them
+- Opens a **popup** when you click a feature, in either mode, with text about that place, sources, visiting tips and historical or modern photos. A **Listen** button reads the popup's text aloud, so the map can work as a tour guide while you walk your itinerary. Popups open only when you click. The slider never opens them
 - Lets you build an **itinerary**, in either mode: an "Add to itinerary" button in each popup puts the feature on your list. The list opens in its own panel, and you can filter the map to show only your itinerary items
 - Can show **your own location** as a blue dot, if you allow it, which helps when you're on the spot following your itinerary
 - Lets you switch the basemap (topographic, aerial, light)
@@ -257,7 +257,7 @@ Keep it short and current. The full step-by-step plan is in `PLAN.md`. A record 
 
 ## The project
 
-History Maps is a travel app for people who love history. Each map shows the history of one place: points, lines and polygons for places and events, shown in two modes. **Exploration mode** (the default) shows every feature. **Chronology mode** adds a time slider that steps through chosen years and a story pane that tells the history for the selected year. Both modes have popups with text and photos when a feature is clicked, an itinerary that visitors build from the popups, and a basemap switcher. A start page lists all the maps.
+History Maps is a travel app for people who love history. Each map shows the history of one place: points, lines and polygons for places and events, shown in two modes. **Exploration mode** (the default) shows every feature. **Chronology mode** adds a time slider that steps through chosen years and a story pane that tells the history for the selected year. Both modes have popups with text and photos when a feature is clicked, a **Listen** button that reads the popup aloud, an itinerary that visitors build from the popups, and a basemap switcher. A start page lists all the maps.
 
 - **Team:** two brothers on separate computers. `PLAN.md` calls them Person A and Person B.
   - **Person A** owns the repository, builds the Prague map (`public/maps/prague/`) and leads the shared app.
@@ -1431,6 +1431,61 @@ export function useUserLocation() {
 
 The visitor's location is used only to draw the blue dot. It never leaves their browser, and it is only collected while they have it switched on. Browsers ask permission the first time, and only allow location on secure (`https://`) sites and on `localhost`.
 
+**`src/hooks/useSpeech.js`**
+
+```js
+import { useEffect, useRef, useState } from 'react';
+
+// Reads text aloud with the voice built into the visitor's device
+// (the browser's speech synthesis). No sound files and no extra cost.
+const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+
+// Written shorthand that sounds wrong read aloud: "c. 1170 – 1342".
+function forSpeech(text) {
+  return text.replace(/\bc\.\s*/g, 'circa ').replace(/\s*[–—]\s*/g, ' to ');
+}
+
+// Some browsers stop reading long text partway through,
+// so the text is read one sentence at a time.
+function sentences(text) {
+  return (text.match(/[^.!?]+[.!?]*/g) ?? [text]).map((s) => s.trim()).filter(Boolean);
+}
+
+export function useSpeech() {
+  const [speaking, setSpeaking] = useState(false);
+  const run = useRef(0); // ignores events from text that was stopped
+
+  // Stop reading when the popup closes or switches to another feature.
+  useEffect(() => () => supported && speechSynthesis.cancel(), []);
+
+  function speak(paragraphs) {
+    speechSynthesis.cancel();
+    const current = ++run.current;
+    const done = () => current === run.current && setSpeaking(false);
+    const parts = paragraphs.filter(Boolean).map(forSpeech).flatMap(sentences);
+
+    parts.forEach((part, i) => {
+      const utterance = new SpeechSynthesisUtterance(part);
+      utterance.lang = 'en';
+      utterance.onerror = done;
+      if (i === parts.length - 1) utterance.onend = done;
+      speechSynthesis.speak(utterance);
+    });
+    setSpeaking(parts.length > 0);
+  }
+
+  function stop() {
+    run.current++;
+    speechSynthesis.cancel();
+    setSpeaking(false);
+  }
+
+  return { supported, speaking, speak, stop };
+}
+```
+
+Read-aloud uses the voice built into the visitor's phone or computer (the browser's speech synthesis), so it needs no sound files and costs nothing. The voice depends on the device. It reads one sentence at a time, because some browsers stop partway through long text. It also turns written shorthand into speech, so "c. 1170 – 1342" is read as "circa 1170 to 1342".
+
 **`src/hooks/useItinerary.js`**
 
 ```js
@@ -1624,6 +1679,7 @@ export default function MapView({ mapRef, bounds, features, basemap, selectedId,
 ```jsx
 import { useState } from 'react';
 import { Popup } from 'react-map-gl/mapbox';
+import { useSpeech } from '../hooks/useSpeech';
 import { formatYear } from '../lib/time';
 
 function dateText({ kind, startYear, endYear, dateLabel }) {
@@ -1637,15 +1693,39 @@ export default function FeaturePopup({ feature, content, base, at, alsoHere = []
   const { name } = feature.properties;
   const { description, images = [], sources = [], visit } = content ?? {};
   const image = images[photo];
+  const speech = useSpeech();
+
+  // What "Listen" reads: the name, date, description and visiting tip.
+  // Sources and photo captions are left out.
+  function listen() {
+    speech.speak([
+      `${name}.`,
+      `${dateText(feature.properties)}.`,
+      description,
+      visit && `Visiting tip: ${visit}`,
+    ]);
+  }
 
   return (
     <Popup longitude={at[0]} latitude={at[1]} onClose={onClose} closeOnClick={false} maxWidth="340px">
       <article className="popup">
         <h2>{name}</h2>
         <p className="muted">{dateText(feature.properties)}</p>
-        <button className="itinerary-button" aria-pressed={inItinerary} onClick={onToggleItinerary}>
-          {inItinerary ? '✓ In your itinerary (remove)' : '+ Add to itinerary'}
-        </button>
+        <div className="row popup-actions">
+          <button className="itinerary-button" aria-pressed={inItinerary} onClick={onToggleItinerary}>
+            {inItinerary ? '✓ In your itinerary (remove)' : '+ Add to itinerary'}
+          </button>
+          {speech.supported && description && (
+            <button
+              className="listen-button"
+              aria-pressed={speech.speaking}
+              aria-label={speech.speaking ? 'Stop reading aloud' : 'Read aloud'}
+              onClick={speech.speaking ? speech.stop : listen}
+            >
+              {speech.speaking ? '■ Stop' : '🔊 Listen'}
+            </button>
+          )}
+        </div>
 
         {image && (
           <figure>
@@ -1686,6 +1766,8 @@ export default function FeaturePopup({ feature, content, base, at, alsoHere = []
 ```
 
 The popup works the same in both modes. "Also here" lists other features at the same spot, and clicking one switches the popup to it.
+
+**Listen** reads the feature's name, date, description and visiting tip aloud. Sources and photo captions are left out. While it reads, the button becomes **Stop**. Closing the popup, or switching to another feature, stops the reading. The button only appears when the feature has a description and the browser can speak.
 
 ## Step 17: Build the story pane and controls
 
@@ -2320,6 +2402,9 @@ h1, h2, h3 { font-family: Georgia, serif; margin: 0; }
 .popup figure { margin: 0.5rem 0; }
 .popup img { width: 100%; max-height: 200px; object-fit: cover; border-radius: 4px; }
 .popup figcaption { font-size: 0.8rem; }
+.popup-actions { flex-wrap: wrap; margin: 0.25rem 0; }
+.popup-actions .itinerary-button { margin: 0; }
+.listen-button[aria-pressed='true'] { background: #7a5c2e; color: #fff; border-color: #7a5c2e; }
 .also-here { border-top: 1px solid #ddd; padding-top: 0.4rem; font-size: 0.85rem; }
 
 .gallery { max-width: 720px; margin: 0 auto; padding: 2rem 1rem; }
@@ -2406,6 +2491,13 @@ Run `npm run dev`, open `http://localhost:5173` and check:
 - [ ] **Show only my itinerary on the map** hides everything else, and unticking it brings it back
 - [ ] In chronology mode with the filter on, moving the slider to a year before your items existed hides them, and the panel says so
 - [ ] After reloading the page, your itinerary is still there
+
+**Read aloud**
+
+- [ ] The Charles Bridge popup has a **Listen** button. Pressing it reads the name, date, description and visiting tip aloud
+- [ ] While reading, the button shows **Stop**, and pressing it stops the reading
+- [ ] Closing the popup stops the reading
+- [ ] Features with no description yet have no **Listen** button
 
 **Your location** (on your computer: the browser uses its rough network location)
 
@@ -2940,7 +3032,7 @@ Tips:
 
 ## Step 24: Add text and photos
 
-1. Write each entry in `content.json`. Aim for 60–150 words, starting with why the place matters.
+1. Write each entry in `content.json`. Aim for 60–150 words, starting with why the place matters. Visitors may **hear** it rather than read it, so press **Listen** and check it sounds right. Short sentences work best, and spell out anything a voice could stumble on.
 2. Find photos on [Wikimedia Commons](https://commons.wikimedia.org), in archives and in your own collection.
 3. **Use:** public domain, CC0, CC BY, CC BY-SA, or your own photos. **Don't use:** any license with "NC" (non-commercial), or images with no license stated.
 4. Resize photos to about 1200 pixels wide and save them as JPG or WebP, ideally under 300 kB. Large photos make both the app and the repository slow.
@@ -3011,7 +3103,7 @@ The `single-page-application` setting lets links such as `/maps/prague` open dir
 
 Anyone can see the live token in their browser. That is normal for Mapbox public tokens, and it is why the address restriction matters.
 
-**Part 5 is done when** the public link works on both of your phones, including a direct link to `/maps/prague`. Also check **Show my location** on a phone, because the live site is the first place you can try it with real GPS.
+**Part 5 is done when** the public link works on both of your phones, including a direct link to `/maps/prague`. Also check **Show my location** and a popup's **Listen** button on a phone. The live site is the first place you can try them with real GPS and the phone's own voice.
 
 ---
 
@@ -3027,6 +3119,7 @@ Show the maps to three to five people who travel. Watch them use it without help
 
 - [ ] Itinerary: reorder items, show them as numbered markers, and draw a walking route between them
 - [ ] Itinerary: share it as a link, or print it with each item's visiting tips
+- [ ] Read-aloud: a **Listen** button for the story pane, a choice of voice and speed, and reading the next itinerary item when you arrive near it
 - [ ] Location: an option to keep the map centered on you as you walk, an arrow showing which way you face, and the distance to each itinerary item
 - [ ] Put the mode and the step in the web address, so a link can open the map in chronology mode at a chosen year
 - [ ] Briefly highlight the features that are new in the current step
@@ -3105,6 +3198,8 @@ A sensible order is to make the website work well on phones, then try Capacitor.
 | The story pane shows the wrong text for a year | A year in `story.json` is wrong, or the steps are out of order. Run `npm run validate` |
 | The itinerary is empty on another computer or browser | It is saved in each browser separately. That is expected until there are accounts |
 | The map doesn't move at a story step | The step has no `focus` or `camera`. Run `npm run validate` |
+| **Listen** makes no sound | Check the device's volume and silent mode. The voice comes from the device, and some phones mute it in silent mode |
+| No **Listen** button | The feature has no description yet, or the browser can't speak |
 | **Show my location** does nothing on a phone | Location only works on `https://` sites. Test it on the live site, not by opening your computer's dev server on the phone |
 | Your ArcGIS edits don't show in the app | The edits weren't saved in ArcGIS Pro, or the export script wasn't run |
 | Feature appears in the ocean | Longitude and latitude are swapped |
@@ -3173,3 +3268,4 @@ Node 22 · Vite 8.4 · React 19.3 · mapbox-gl 3.37 · react-map-gl 8.1 · react
 | 2026-12-22 | Two modes: exploration (all features, no slider, the default) and chronology (slider and story pane) | Visitors can explore freely, and choose the guided history when they want it |
 | 2026-12-22 | Each story step can set its view with `focus` (automatic fit) and `camera` (exact center, zoom, bearing, pitch). The map flies there but never locks | Each moment of the story is shown where it happened, and visitors stay free to explore |
 | 2026-12-22 | Show the visitor's GPS location on request. It never leaves their browser | Helps people on the spot follow their itinerary |
+| 2026-12-24 | A **Listen** button in popups reads the text aloud with the device's own voice | Turns the map into a tour guide. No recordings or extra cost |
