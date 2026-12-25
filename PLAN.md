@@ -6,10 +6,10 @@ This is the one plan for the whole project, and both of you follow it. It lives 
 
 ## Who is who
 
-| | Builds | Also |
-|---|---|---|
-| **Person A** (you) | The Prague map | Creates the shared repository, leads the shared app, puts the site online |
-| **Person B** (your brother) | A second map, of a place he chooses | Reviews changes to the shared app |
+|                             | Builds                              | Also                                                                      |
+| --------------------------- | ----------------------------------- | ------------------------------------------------------------------------- |
+| **Person A** (you)          | The Prague map                      | Creates the shared repository, leads the shared app, puts the site online |
+| **Person B** (your brother) | A second map, of a place he chooses | Reviews changes to the shared app                                         |
 
 Tip: use **Find and Replace** in VS Code to change "Person A" and "Person B" to your names.
 
@@ -70,11 +70,11 @@ A map is just a folder of data files: shapes, dates, the story, text and photos.
 
 ## Three kinds of work
 
-| Kind of work | Who | Where | Part |
-|---|---|---|---|
-| **Setup:** tools, accounts, the repository | Both (Person A creates the repository) | Your computer, GitHub | 1 |
-| **The shared app:** the code that displays every map | Person A builds it, Person B reviews it | `src/`, `scripts/` | 3 |
-| **Your map:** research, shapes, story, text, photos | Each of you, for your own map | `public/maps/<your-map>/` | 2 and 4 |
+| Kind of work                                         | Who                                     | Where                     | Part    |
+| ---------------------------------------------------- | --------------------------------------- | ------------------------- | ------- |
+| **Setup:** tools, accounts, the repository           | Both (Person A creates the repository)  | Your computer, GitHub     | 1       |
+| **The shared app:** the code that displays every map | Person A builds it, Person B reviews it | `src/`, `scripts/`        | 3       |
+| **Your map:** research, shapes, story, text, photos  | Each of you, for your own map           | `public/maps/<your-map>/` | 2 and 4 |
 
 ## Working at the same time
 
@@ -88,14 +88,14 @@ Only three things are shared, and they need a little care:
 
 ## How the work runs side by side
 
-| Stage | Person A | Person B |
-|---|---|---|
-| 1 | Install tools, create the project and repository (Steps 1–4, 6) | Install tools, get a Mapbox account (Steps 1, 6). Choose a place to map |
-| 2 | Create the Prague starter folder (Step 11) | Join the repository (Step 5). Start researching his place |
-| 3 | Build the shared app (Steps 12–20) | Create his starter folder (Step 11). Review Person A's app changes. Keep researching |
-| 4 | Research and finish Prague (Steps 21–26) | Research and finish his map (Steps 21–26). He can now see it in the app |
-| 5 | Put the site online (Step 27) | Check the live site on his phone |
-| 6 | Polish together (Step 28) | Polish together (Step 28) |
+| Stage | Person A                                                        | Person B                                                                             |
+| ----- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| 1     | Install tools, create the project and repository (Steps 1–4, 6) | Install tools, get a Mapbox account (Steps 1, 6). Choose a place to map              |
+| 2     | Create the Prague starter folder (Step 11)                      | Join the repository (Step 5). Start researching his place                            |
+| 3     | Build the shared app (Steps 12–20)                              | Create his starter folder (Step 11). Review Person A's app changes. Keep researching |
+| 4     | Research and finish Prague (Steps 21–26)                        | Research and finish his map (Steps 21–26). He can now see it in the app              |
+| 5     | Put the site online (Step 27)                                   | Check the live site on his phone                                                     |
+| 6     | Polish together (Step 28)                                       | Polish together (Step 28)                                                            |
 
 **The one thing Person B waits for:** he can research and prepare his data at any time, but he can only **see** his map in the app once Part 3 is merged.
 
@@ -142,19 +142,19 @@ Update these tables in the same pull request as the work.
 
 ### Shared work
 
-| Part | Done when | Owner | Status |
-|---|---|---|---|
-| 1. Set up | Both of you can run the app from the shared repository | Both | Not started |
+| Part                    | Done when                                                      | Owner    | Status      |
+| ----------------------- | -------------------------------------------------------------- | -------- | ----------- |
+| 1. Set up               | Both of you can run the app from the shared repository         | Both     | Done        |
 | 3. Build the shared app | The checklist in Step 18 passes and GitHub shows a green check | Person A | Not started |
-| 5. Put it online | The site opens from a public link on both of your phones | Person A | Not started |
-| 6. Polish | You'd be happy to show it to a stranger | Both | Not started |
+| 5. Put it online        | The site opens from a public link on both of your phones       | Person A | Not started |
+| 6. Polish               | You'd be happy to show it to a stranger                        | Both     | Not started |
 
 ### Maps
 
-| Map | Folder | Owner | Stage | Features finished |
-|---|---|---|---|---|
-| Prague | `prague` | Person A | Not started | 0 of about 25 |
-| _(his place)_ | | Person B | Choosing a place | |
+| Map    | Folder   | Owner    | Stage                   | Features finished |
+| ------ | -------- | -------- | ----------------------- | ----------------- |
+| Prague | `prague` | Person A | Starter folder (Part 2) | 0 of about 25     |
+| Split  | `split`  | Person B | Starter folder (Part 2) |                   |
 
 Stages: Choosing a place → Starter folder (Part 2) → Researching and digitizing (Part 4) → In the gallery (Step 26)
 
@@ -209,13 +209,13 @@ npm install -D vitest prettier
 code .
 ```
 
-| Package | What it does |
-|---|---|
-| `mapbox-gl` | Draws the map |
-| `react-map-gl` | Lets you use Mapbox as React components |
+| Package        | What it does                                            |
+| -------------- | ------------------------------------------------------- |
+| `mapbox-gl`    | Draws the map                                           |
+| `react-map-gl` | Lets you use Mapbox as React components                 |
 | `react-router` | Gives each page its own address, such as `/maps/prague` |
-| `vitest` | Runs automatic tests |
-| `prettier` | Keeps code formatting consistent between the two of you |
+| `vitest`       | Runs automatic tests                                    |
+| `prettier`     | Keeps code formatting consistent between the two of you |
 
 Run `npm run dev` and open `http://localhost:5173`. You should see the Vite starter page. Press `Ctrl+C` in the terminal to stop it.
 
@@ -238,17 +238,17 @@ The starter page will now show an error. That is expected until Part 3.
 
 The project is recorded in three places:
 
-| Where | What goes in it | When it changes |
-|---|---|---|
-| `PLAN.md` | Steps, status tables, decision log | When something major changes |
-| `CLAUDE.md` | What the project is, where things are, the rules, who is working on what | When the work shifts |
-| Commits and pull requests | Every small change | All the time, with no extra effort |
+| Where                     | What goes in it                                                          | When it changes                    |
+| ------------------------- | ------------------------------------------------------------------------ | ---------------------------------- |
+| `PLAN.md`                 | Steps, status tables, decision log                                       | When something major changes       |
+| `CLAUDE.md`               | What the project is, where things are, the rules, who is working on what | When the work shifts               |
+| Commits and pull requests | Every small change                                                       | All the time, with no extra effort |
 
 `CLAUDE.md` is **not** a change log. Git already records every change, so write clear commit messages and pull request descriptions instead. You can read the history with `git log --oneline` or on GitHub.
 
 **`CLAUDE.md`**
 
-````markdown
+```markdown
 # CLAUDE.md
 
 A briefing for Claude (and for any new collaborator). Claude Code reads this file automatically when it opens the project. In a claude.ai chat, attach this file and `PLAN.md`.
@@ -270,10 +270,10 @@ History Maps is a travel app for people who love history. Each map shows the his
 
 Update this section when the work shifts.
 
-| Person | Working on | Branch |
-|---|---|---|
-| Person A | Part 1: setting up the project | |
-| Person B | Choosing a place and researching it | |
+| Person   | Working on                          | Branch |
+| -------- | ----------------------------------- | ------ |
+| Person A | Part 1: setting up the project      |        |
+| Person B | Choosing a place and researching it |        |
 
 ## Tech stack
 
@@ -298,12 +298,14 @@ Vite, React (JavaScript, not TypeScript), Mapbox GL JS through `react-map-gl/map
 ## Rules
 
 **Working together**
+
 - Never commit to `main` directly. Use a branch and a pull request.
 - Branch names start with `prague/`, `<map-name>/`, `app/`, `plan/` or `fix/`.
 - A map folder belongs to the person building that map, who merges his own changes to it. Changes in `src/`, `scripts/` or `categories.js` affect every map, so the other person reviews them first.
 - Keep each pull request to one piece of work. Don't mix map data and app code.
 
 **Map data** (full format in `PLAN.md`, Step 10)
+
 - Coordinates are longitude first, then latitude.
 - A feature's `id` never changes once created, because `content.json` is keyed on it.
 - Places that changed over time get one feature per phase, sharing a `placeId`.
@@ -319,6 +321,7 @@ Vite, React (JavaScript, not TypeScript), Mapbox GL JS through `react-map-gl/map
 - Never trace shapes from Mapbox or Google imagery. Check Esri's terms before tracing Esri basemaps. Trace from Prague Geoportal open data (credit "data base © IPR Praha") or out-of-copyright maps.
 
 **Code**
+
 - Keep the app working for every map. Nothing in `src/` may mention a specific map.
 - Don't add a package without agreeing on it first.
 - Keep the Mapbox logo and attribution visible.
@@ -344,7 +347,7 @@ Vite, React (JavaScript, not TypeScript), Mapbox GL JS through `react-map-gl/map
 - To get a step's `camera` numbers, use the **Copy map view (dev)** button while running `npm run dev`.
 - Location only works on `https://` or `localhost`, so test it on phones using the live site.
 - The "chunk larger than 500 kB" build warning is the Mapbox library, and it is expected.
-````
+```
 
 Some lines mention files you'll create later. That is fine: the briefing describes the finished setup.
 
@@ -433,12 +436,12 @@ git checkout -b prague/add-charles-bridge
 
 Start the name with what it's about:
 
-| Start with | For | Example |
-|---|---|---|
-| `prague/` or `<your-map>/` | Your map's data | `prague/add-charles-bridge` |
-| `app/` | The shared app | `app/timeline-controls` |
-| `plan/` | `PLAN.md` or `CLAUDE.md` | `plan/update-status` |
-| `fix/` | Fixing a bug | `fix/popup-close-button` |
+| Start with                 | For                      | Example                     |
+| -------------------------- | ------------------------ | --------------------------- |
+| `prague/` or `<your-map>/` | Your map's data          | `prague/add-charles-bridge` |
+| `app/`                     | The shared app           | `app/timeline-controls`     |
+| `plan/`                    | `PLAN.md` or `CLAUDE.md` | `plan/update-status`        |
+| `fix/`                     | Fixing a bug             | `fix/popup-close-button`    |
 
 **3. Work, and save as you go**
 
@@ -458,11 +461,11 @@ On GitHub, click **Compare & pull request**, write what you changed, and create 
 
 **5. Merge it**
 
-| What your pull request changes | Who merges |
-|---|---|
-| Only your own map folder | You, straight away |
+| What your pull request changes                      | Who merges                                   |
+| --------------------------------------------------- | -------------------------------------------- |
+| Only your own map folder                            | You, straight away                           |
 | `src/`, `scripts/`, `index.json` or the data format | You, after the other person has looked at it |
-| `PLAN.md` or `CLAUDE.md` | You. Mention it to the other person |
+| `PLAN.md` or `CLAUDE.md`                            | You. Mention it to the other person          |
 
 Then clean up:
 
@@ -512,6 +515,7 @@ Then open a pull request and merge it.
 ## What changed
 
 ## Checklist
+
 - [ ] `npm run check` passes on my computer
 - [ ] I looked at the change in the browser
 - [ ] PLAN.md is up to date (status table, steps, decision log), or nothing in it changed
@@ -566,48 +570,48 @@ history-maps/
 
 Each map has seven files:
 
-| File | What it holds |
-|---|---|
-| `map.json` | The map's title, summary, starting area and eras |
-| `points.geojson` | Features drawn as points |
-| `lines.geojson` | Features drawn as lines |
-| `polygons.geojson` | Features drawn as areas |
-| `story.json` | The narrative: an introduction, then one entry for each year on the time slider |
-| `content.json` | Each feature's popup text, sources and photo details |
-| `images/` | The photo files |
+| File               | What it holds                                                                   |
+| ------------------ | ------------------------------------------------------------------------------- |
+| `map.json`         | The map's title, summary, starting area and eras                                |
+| `points.geojson`   | Features drawn as points                                                        |
+| `lines.geojson`    | Features drawn as lines                                                         |
+| `polygons.geojson` | Features drawn as areas                                                         |
+| `story.json`       | The narrative: an introduction, then one entry for each year on the time slider |
+| `content.json`     | Each feature's popup text, sources and photo details                            |
+| `images/`          | The photo files                                                                 |
 
 Shapes and dates go in the `.geojson` files. Writing goes in `story.json` and `content.json`. That way, redrawing a shape in ArcGIS Pro never touches your text.
 
 **There are two kinds of writing, and they do different jobs:**
 
-| | `story.json` (the story pane) | `content.json` (popups) |
-|---|---|---|
-| Organized by | Year | Feature |
-| Tells you | What happened at this moment, and why it mattered | What this place is, and what you can see there today |
-| Shown when | You move the time slider | You click a feature |
-| Example | "1344: Work begins on a Gothic cathedral…" | "St Vitus Cathedral: the largest church in the country…" |
+|              | `story.json` (the story pane)                     | `content.json` (popups)                                  |
+| ------------ | ------------------------------------------------- | -------------------------------------------------------- |
+| Organized by | Year                                              | Feature                                                  |
+| Tells you    | What happened at this moment, and why it mattered | What this place is, and what you can see there today     |
+| Shown when   | You move the time slider                          | You click a feature                                      |
+| Example      | "1344: Work begins on a Gothic cathedral…"        | "St Vitus Cathedral: the largest church in the country…" |
 
 ### `map.json`
 
-| Field | Meaning |
-|---|---|
-| `title` | Shown on the start page and the map |
-| `summary` | One sentence for the start page |
-| `bounds` | `[west, south, east, north]`. The map opens showing this area, and every feature must be inside it |
-| `eras` | Named periods shown on the timeline, each with `label`, `startYear` and `endYear` |
+| Field     | Meaning                                                                                            |
+| --------- | -------------------------------------------------------------------------------------------------- |
+| `title`   | Shown on the start page and the map                                                                |
+| `summary` | One sentence for the start page                                                                    |
+| `bounds`  | `[west, south, east, north]`. The map opens showing this area, and every feature must be inside it |
+| `eras`    | Named periods shown on the timeline, each with `label`, `startYear` and `endYear`                  |
 
 ### Feature properties (in the `.geojson` files)
 
-| Property | Required | Meaning |
-|---|---|---|
-| `id` | Yes | Unique within your map, lowercase with hyphens: `charles-bridge`. Don't change it later, because the text and photos are attached to it |
-| `name` | Yes | Shown on the map and in the popup |
-| `kind` | Yes | `place` or `event` |
-| `category` | Yes | One of the categories in `src/lib/categories.js` |
-| `startYear` | Yes | Whole number, used for ordering. Use negative numbers for BCE |
-| `endYear` | No | Year it disappeared or was replaced. `null` if it still exists. For events, use it only if the event lasted several years |
-| `dateLabel` | No | The date shown to readers, such as `c. 1170 – 1342` or `17 November 1989`. Without it, the app shows the years |
-| `placeId` | No | The same value on each phase of one place, such as `st-vitus` |
+| Property    | Required | Meaning                                                                                                                                 |
+| ----------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`        | Yes      | Unique within your map, lowercase with hyphens: `charles-bridge`. Don't change it later, because the text and photos are attached to it |
+| `name`      | Yes      | Shown on the map and in the popup                                                                                                       |
+| `kind`      | Yes      | `place` or `event`                                                                                                                      |
+| `category`  | Yes      | One of the categories in `src/lib/categories.js`                                                                                        |
+| `startYear` | Yes      | Whole number, used for ordering. Use negative numbers for BCE                                                                           |
+| `endYear`   | No       | Year it disappeared or was replaced. `null` if it still exists. For events, use it only if the event lasted several years               |
+| `dateLabel` | No       | The date shown to readers, such as `c. 1170 – 1342` or `17 November 1989`. Without it, the app shows the years                          |
+| `placeId`   | No       | The same value on each phase of one place, such as `st-vitus`                                                                           |
 
 **How dates work**
 
@@ -664,16 +668,16 @@ Each entry uses the feature's `id`:
 }
 ```
 
-| Field | Meaning |
-|---|---|
-| `intro` | Shown when chronology mode starts, before the slider is moved. A short overview of the whole place |
-| `steps` | **The years on the time slider**, in order, each year once. Only these years appear on the slider |
-| `year` | The year of this step. The map shows what existed in this year |
-| `dateLabel` | Optional. Shown instead of the bare year, such as `c. 930` or `17 November 1989` |
-| `title` | A short headline for the step |
-| `text` | The narrative, as a list of paragraphs |
-| `focus` | Optional. The `id`s of features the step is about. The map fits itself around them. Their popups don't open |
-| `camera` | Optional. Exact view settings for the step, which override the automatic fit. Use `null` until you've decided. See below |
+| Field       | Meaning                                                                                                                  |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `intro`     | Shown when chronology mode starts, before the slider is moved. A short overview of the whole place                       |
+| `steps`     | **The years on the time slider**, in order, each year once. Only these years appear on the slider                        |
+| `year`      | The year of this step. The map shows what existed in this year                                                           |
+| `dateLabel` | Optional. Shown instead of the bare year, such as `c. 930` or `17 November 1989`                                         |
+| `title`     | A short headline for the step                                                                                            |
+| `text`      | The narrative, as a list of paragraphs                                                                                   |
+| `focus`     | Optional. The `id`s of features the step is about. The map fits itself around them. Their popups don't open              |
+| `camera`    | Optional. Exact view settings for the step, which override the automatic fit. Use `null` until you've decided. See below |
 
 **How the slider, the story and the map stay together in chronology mode:** the slider only stops at the years listed in `story.json`. At each stop, the story pane shows that step's text, and the map shows every feature that exists in that year, based on each feature's `startYear` and `endYear`. So if St Vitus Cathedral has `startYear` 1344, it appears when the slider reaches the 1344 step.
 
@@ -681,21 +685,21 @@ Each entry uses the feature's `id`:
 
 At each step in chronology mode, the map flies to that step's view. Visitors can then pan and zoom freely. Moving to the step again, or pressing **Return to this view** in the story pane, brings the view back. The view comes from `focus` and `camera`:
 
-| You set | The map |
-|---|---|
-| `focus` only | Fits itself around those features, zooming in no closer than level 15. A good automatic start |
+| You set              | The map                                                                                                                    |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `focus` only         | Fits itself around those features, zooming in no closer than level 15. A good automatic start                              |
 | `focus` and `camera` | Starts from the fit, then applies whatever `camera` sets. For example, `{ "zoom": 16.5 }` zooms in closer on the same spot |
-| `camera` only | Goes exactly where `camera` says. Useful when the place has no feature, such as where a lost bridge stood |
-| Neither | Stays where it was. The checker warns about this |
+| `camera` only        | Goes exactly where `camera` says. Useful when the place has no feature, such as where a lost bridge stood                  |
+| Neither              | Stays where it was. The checker warns about this                                                                           |
 
 `camera` can hold any of these. Leave out the ones you don't need:
 
-| Setting | Meaning | Range |
-|---|---|---|
-| `center` | `[longitude, latitude]` the map centers on | Inside the map's bounds |
-| `zoom` | How close: 13 is a district, 16 is a single building | 0–22 |
-| `bearing` | Rotation in degrees. 0 is north up | -360–360 |
-| `pitch` | Tilt in degrees. 0 is straight down, 60 is a strong 3D angle | 0–85 |
+| Setting   | Meaning                                                      | Range                   |
+| --------- | ------------------------------------------------------------ | ----------------------- |
+| `center`  | `[longitude, latitude]` the map centers on                   | Inside the map's bounds |
+| `zoom`    | How close: 13 is a district, 16 is a single building         | 0–22                    |
+| `bearing` | Rotation in degrees. 0 is north up                           | -360–360                |
+| `pitch`   | Tilt in degrees. 0 is straight down, 60 is a strong 3D angle | 0–85                    |
 
 The easiest way to get the numbers is to set the view by eye. While running `npm run dev`, a **Copy map view (dev)** button appears at the bottom left of the map. Pan, zoom and tilt to the view you want (right-click and drag tilts and turns the map), press the button, and paste the result into the step. The button never appears on the live site.
 
@@ -738,12 +742,32 @@ mkdir -p src/pages src/components src/hooks src/lib
   "eras": [
     { "label": "Early settlement", "startYear": 800, "endYear": 1230 },
     { "label": "Medieval towns", "startYear": 1230, "endYear": 1346 },
-    { "label": "Charles IV and the Gothic city", "startYear": 1346, "endYear": 1419 },
+    {
+      "label": "Charles IV and the Gothic city",
+      "startYear": 1346,
+      "endYear": 1419
+    },
     { "label": "Hussites to Habsburgs", "startYear": 1419, "endYear": 1620 },
-    { "label": "Baroque and Enlightenment", "startYear": 1620, "endYear": 1848 },
-    { "label": "Industry and national revival", "startYear": 1848, "endYear": 1918 },
-    { "label": "Republic, war and communism", "startYear": 1918, "endYear": 1989 },
-    { "label": "After the Velvet Revolution", "startYear": 1989, "endYear": 2100 }
+    {
+      "label": "Baroque and Enlightenment",
+      "startYear": 1620,
+      "endYear": 1848
+    },
+    {
+      "label": "Industry and national revival",
+      "startYear": 1848,
+      "endYear": 1918
+    },
+    {
+      "label": "Republic, war and communism",
+      "startYear": 1918,
+      "endYear": 1989
+    },
+    {
+      "label": "After the Velvet Revolution",
+      "startYear": 1989,
+      "endYear": 2100
+    }
   ]
 }
 ```
@@ -756,47 +780,72 @@ mkdir -p src/pages src/components src/hooks src/lib
   "features": [
     {
       "type": "Feature",
-      "geometry": {"type": "Point", "coordinates": [14.4005, 50.0909]},
+      "geometry": { "type": "Point", "coordinates": [14.4005, 50.0909] },
       "properties": {
-        "id": "st-vitus-rotunda", "placeId": "st-vitus", "name": "Rotunda of St Vitus",
-        "kind": "place", "category": "religious",
-        "startYear": 930, "endYear": 1060, "dateLabel": "c. 930 – 1060"
+        "id": "st-vitus-rotunda",
+        "placeId": "st-vitus",
+        "name": "Rotunda of St Vitus",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 930,
+        "endYear": 1060,
+        "dateLabel": "c. 930 – 1060"
       }
     },
     {
       "type": "Feature",
-      "geometry": {"type": "Point", "coordinates": [14.4005, 50.0909]},
+      "geometry": { "type": "Point", "coordinates": [14.4005, 50.0909] },
       "properties": {
-        "id": "st-vitus-basilica", "placeId": "st-vitus", "name": "Basilica of St Vitus",
-        "kind": "place", "category": "religious",
-        "startYear": 1060, "endYear": 1344, "dateLabel": null
+        "id": "st-vitus-basilica",
+        "placeId": "st-vitus",
+        "name": "Basilica of St Vitus",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 1060,
+        "endYear": 1344,
+        "dateLabel": null
       }
     },
     {
       "type": "Feature",
-      "geometry": {"type": "Point", "coordinates": [14.4005, 50.0909]},
+      "geometry": { "type": "Point", "coordinates": [14.4005, 50.0909] },
       "properties": {
-        "id": "st-vitus-cathedral", "placeId": "st-vitus", "name": "St Vitus Cathedral",
-        "kind": "place", "category": "religious",
-        "startYear": 1344, "endYear": null, "dateLabel": "Begun 1344, completed 1929"
+        "id": "st-vitus-cathedral",
+        "placeId": "st-vitus",
+        "name": "St Vitus Cathedral",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 1344,
+        "endYear": null,
+        "dateLabel": "Begun 1344, completed 1929"
       }
     },
     {
       "type": "Feature",
-      "geometry": {"type": "Point", "coordinates": [14.4022, 50.0903]},
+      "geometry": { "type": "Point", "coordinates": [14.4022, 50.0903] },
       "properties": {
-        "id": "second-defenestration", "placeId": null, "name": "Defenestration of Prague",
-        "kind": "event", "category": "event",
-        "startYear": 1618, "endYear": null, "dateLabel": "23 May 1618"
+        "id": "second-defenestration",
+        "placeId": null,
+        "name": "Defenestration of Prague",
+        "kind": "event",
+        "category": "event",
+        "startYear": 1618,
+        "endYear": null,
+        "dateLabel": "23 May 1618"
       }
     },
     {
       "type": "Feature",
-      "geometry": {"type": "Point", "coordinates": [14.4185, 50.0818]},
+      "geometry": { "type": "Point", "coordinates": [14.4185, 50.0818] },
       "properties": {
-        "id": "velvet-revolution", "placeId": null, "name": "Velvet Revolution begins",
-        "kind": "event", "category": "event",
-        "startYear": 1989, "endYear": null, "dateLabel": "17 November 1989"
+        "id": "velvet-revolution",
+        "placeId": null,
+        "name": "Velvet Revolution begins",
+        "kind": "event",
+        "category": "event",
+        "startYear": 1989,
+        "endYear": null,
+        "dateLabel": "17 November 1989"
       }
     }
   ]
@@ -811,20 +860,42 @@ mkdir -p src/pages src/components src/hooks src/lib
   "features": [
     {
       "type": "Feature",
-      "geometry": { "type": "LineString", "coordinates": [[14.4078, 50.0872], [14.4137, 50.0864]] },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [14.4078, 50.0872],
+          [14.4137, 50.0864]
+        ]
+      },
       "properties": {
-        "id": "judith-bridge", "placeId": "charles-bridge", "name": "Judith Bridge",
-        "kind": "place", "category": "infrastructure",
-        "startYear": 1170, "endYear": 1342, "dateLabel": "c. 1170 – 1342"
+        "id": "judith-bridge",
+        "placeId": "charles-bridge",
+        "name": "Judith Bridge",
+        "kind": "place",
+        "category": "infrastructure",
+        "startYear": 1170,
+        "endYear": 1342,
+        "dateLabel": "c. 1170 – 1342"
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "LineString", "coordinates": [[14.4076, 50.0870], [14.4137, 50.0861]] },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [14.4076, 50.087],
+          [14.4137, 50.0861]
+        ]
+      },
       "properties": {
-        "id": "charles-bridge", "placeId": "charles-bridge", "name": "Charles Bridge",
-        "kind": "place", "category": "infrastructure",
-        "startYear": 1357, "endYear": null, "dateLabel": "Begun 1357"
+        "id": "charles-bridge",
+        "placeId": "charles-bridge",
+        "name": "Charles Bridge",
+        "kind": "place",
+        "category": "infrastructure",
+        "startYear": 1357,
+        "endYear": null,
+        "dateLabel": "Begun 1357"
       }
     }
   ]
@@ -839,20 +910,57 @@ mkdir -p src/pages src/components src/hooks src/lib
   "features": [
     {
       "type": "Feature",
-      "geometry": {"type": "Polygon", "coordinates": [[[14.3935, 50.0905], [14.3955, 50.0918], [14.4035, 50.0922], [14.406, 50.0905], [14.403, 50.0893], [14.396, 50.0895], [14.3935, 50.0905]]]},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [14.3935, 50.0905],
+            [14.3955, 50.0918],
+            [14.4035, 50.0922],
+            [14.406, 50.0905],
+            [14.403, 50.0893],
+            [14.396, 50.0895],
+            [14.3935, 50.0905]
+          ]
+        ]
+      },
       "properties": {
-        "id": "prague-castle", "placeId": null, "name": "Prague Castle",
-        "kind": "place", "category": "castle",
-        "startYear": 880, "endYear": null, "dateLabel": "Founded c. 880"
+        "id": "prague-castle",
+        "placeId": null,
+        "name": "Prague Castle",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 880,
+        "endYear": null,
+        "dateLabel": "Founded c. 880"
       }
     },
     {
       "type": "Feature",
-      "geometry": {"type": "Polygon", "coordinates": [[[14.4137, 50.0861], [14.4135, 50.0815], [14.4241, 50.0838], [14.4285, 50.0875], [14.4268, 50.0925], [14.42, 50.092], [14.4155, 50.09], [14.4137, 50.0861]]]},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [14.4137, 50.0861],
+            [14.4135, 50.0815],
+            [14.4241, 50.0838],
+            [14.4285, 50.0875],
+            [14.4268, 50.0925],
+            [14.42, 50.092],
+            [14.4155, 50.09],
+            [14.4137, 50.0861]
+          ]
+        ]
+      },
       "properties": {
-        "id": "old-town", "placeId": null, "name": "Old Town (Staré Město)",
-        "kind": "place", "category": "district",
-        "startYear": 1230, "endYear": null, "dateLabel": "Town privileges c. 1230"
+        "id": "old-town",
+        "placeId": null,
+        "name": "Old Town (Staré Město)",
+        "kind": "place",
+        "category": "district",
+        "startYear": 1230,
+        "endYear": null,
+        "dateLabel": "Town privileges c. 1230"
       }
     }
   ]
@@ -879,9 +987,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "Prince Bořivoj of the Přemyslid family builds a fortified settlement on the hill above the Vltava. It grows into Prague Castle, the seat of Bohemian rulers for the next thousand years."
       ],
-      "focus": [
-        "prague-castle"
-      ],
+      "focus": ["prague-castle"],
       "camera": null
     },
     {
@@ -891,9 +997,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "Prince Wenceslas builds a rotunda dedicated to St Vitus inside Prague Castle. It is the first church on the site where the cathedral stands today."
       ],
-      "focus": [
-        "st-vitus-rotunda"
-      ],
+      "focus": ["st-vitus-rotunda"],
       "camera": null
     },
     {
@@ -903,9 +1007,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "Prince Spytihněv II replaces the rotunda with a bigger Romanesque basilica."
       ],
-      "focus": [
-        "st-vitus-basilica"
-      ],
+      "focus": ["st-vitus-basilica"],
       "camera": null
     },
     {
@@ -915,9 +1017,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "The Judith Bridge, named after Queen Judith, links the castle side of the river with the settlements on the other bank. It is one of the first stone bridges in Central Europe."
       ],
-      "focus": [
-        "judith-bridge"
-      ],
+      "focus": ["judith-bridge"],
       "camera": null
     },
     {
@@ -927,9 +1027,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "The settlement on the right bank of the river receives town privileges. Its market square becomes the heart of the city."
       ],
-      "focus": [
-        "old-town"
-      ],
+      "focus": ["old-town"],
       "camera": null
     },
     {
@@ -941,10 +1039,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       ],
       "focus": [],
       "camera": {
-        "center": [
-          14.4107,
-          50.0867
-        ],
+        "center": [14.4107, 50.0867],
         "zoom": 15.5
       }
     },
@@ -956,9 +1051,7 @@ mkdir -p src/pages src/components src/hooks src/lib
         "Prague becomes the seat of an archbishop, and the foundation stone of a new Gothic cathedral is laid where the basilica stood.",
         "Its first architect, Matthias of Arras, comes from France. The cathedral will not be finished until 1929."
       ],
-      "focus": [
-        "st-vitus-cathedral"
-      ],
+      "focus": ["st-vitus-cathedral"],
       "camera": null
     },
     {
@@ -968,9 +1061,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "Charles IV lays the foundation stone of a new stone bridge near the site of the old one. Today it is known as the Charles Bridge."
       ],
-      "focus": [
-        "charles-bridge"
-      ],
+      "focus": ["charles-bridge"],
       "camera": null
     },
     {
@@ -981,9 +1072,7 @@ mkdir -p src/pages src/components src/hooks src/lib
         "Protestant nobles, angry at the Catholic Habsburg rulers, throw two royal governors and their secretary out of a window at Prague Castle. All three survive the fall.",
         "The revolt that follows helps start the Thirty Years' War."
       ],
-      "focus": [
-        "prague-castle"
-      ],
+      "focus": ["prague-castle"],
       "camera": {
         "zoom": 16,
         "bearing": -20,
@@ -997,9 +1086,7 @@ mkdir -p src/pages src/components src/hooks src/lib
       "text": [
         "Police break up a student march in Prague. Within weeks, mass protests bring communist rule in Czechoslovakia to an end."
       ],
-      "focus": [
-        "velvet-revolution"
-      ],
+      "focus": ["velvet-revolution"],
       "camera": null
     }
   ]
@@ -1036,15 +1123,15 @@ cp -r public/maps/prague public/maps/<map-name>
 
 Then change each file in your new folder:
 
-| File | What to change |
-|---|---|
-| `map.json` | Your `title` and `summary`. Your `bounds`: the west, south, east and north edges of your area. Your own `eras` |
-| `points.geojson` | Delete all features but one. Give it your own `id`, `name`, `kind`, `category` and years, and coordinates inside your area |
-| `lines.geojson` | The same: keep one feature and make it yours |
-| `polygons.geojson` | The same: keep one feature and make it yours |
-| `story.json` | Write your own short `intro`. Keep one step, in a year when your starter features exist, and set its `focus` to `[]` |
-| `content.json` | Replace everything with `{}` |
-| `images/` | Leave it empty |
+| File               | What to change                                                                                                             |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| `map.json`         | Your `title` and `summary`. Your `bounds`: the west, south, east and north edges of your area. Your own `eras`             |
+| `points.geojson`   | Delete all features but one. Give it your own `id`, `name`, `kind`, `category` and years, and coordinates inside your area |
+| `lines.geojson`    | The same: keep one feature and make it yours                                                                               |
+| `polygons.geojson` | The same: keep one feature and make it yours                                                                               |
+| `story.json`       | Write your own short `intro`. Keep one step, in a year when your starter features exist, and set its `focus` to `[]`       |
+| `content.json`     | Replace everything with `{}`                                                                                               |
+| `images/`          | Leave it empty                                                                                                             |
 
 Keep one feature in each `.geojson` file. The ArcGIS Pro setup in Step 23 starts from these files. Rough shapes are fine.
 
@@ -1072,12 +1159,12 @@ Commit after each step. The app won't run properly until Step 18, when all the p
 // One entry per kind of thing shown on any map. The map colours, the legend
 // and the data checker all read this list, so add new categories only here.
 export const CATEGORIES = {
-  district: { label: 'District or town', color: '#8c6d31' },
-  castle: { label: 'Castle or fortification', color: '#7b3294' },
-  religious: { label: 'Religious site', color: '#2166ac' },
-  civic: { label: 'Civic building or square', color: '#d95f02' },
-  infrastructure: { label: 'Bridge, road or railway', color: '#555555' },
-  event: { label: 'Event', color: '#c51b2b' },
+  district: { label: "District or town", color: "#8c6d31" },
+  castle: { label: "Castle or fortification", color: "#7b3294" },
+  religious: { label: "Religious site", color: "#2166ac" },
+  civic: { label: "Civic building or square", color: "#d95f02" },
+  infrastructure: { label: "Bridge, road or railway", color: "#555555" },
+  event: { label: "Event", color: "#c51b2b" },
 };
 ```
 
@@ -1085,9 +1172,9 @@ export const CATEGORIES = {
 
 ```js
 export const BASEMAPS = [
-  { label: 'Topographic', url: 'mapbox://styles/mapbox/outdoors-v12' },
-  { label: 'Aerial', url: 'mapbox://styles/mapbox/satellite-streets-v12' },
-  { label: 'Light', url: 'mapbox://styles/mapbox/light-v11' },
+  { label: "Topographic", url: "mapbox://styles/mapbox/outdoors-v12" },
+  { label: "Aerial", url: "mapbox://styles/mapbox/satellite-streets-v12" },
+  { label: "Light", url: "mapbox://styles/mapbox/light-v11" },
 ];
 ```
 
@@ -1107,7 +1194,7 @@ export function isVisible(properties, year) {
 
   if (startYear > year) return false;
   // Events show during the year(s) they happened.
-  if (kind === 'event') return year <= (endYear ?? startYear);
+  if (kind === "event") return year <= (endYear ?? startYear);
   // Places show until the year they end. In that year the next phase takes over.
   return endYear == null || year < endYear;
 }
@@ -1117,7 +1204,7 @@ export function buildSteps(features) {
   const years = new Set();
   for (const { properties: p } of features) {
     years.add(p.startYear);
-    if (p.kind === 'place' && p.endYear != null) years.add(p.endYear);
+    if (p.kind === "place" && p.endYear != null) years.add(p.endYear);
   }
   return [...years].sort((a, b) => a - b);
 }
@@ -1125,10 +1212,12 @@ export function buildSteps(features) {
 // What appeared and what disappeared in this year.
 export function changesIn(features, year) {
   const started = features.filter((f) => f.properties.startYear === year);
-  const replaced = new Set(started.map((f) => f.properties.placeId).filter(Boolean));
+  const replaced = new Set(
+    started.map((f) => f.properties.placeId).filter(Boolean),
+  );
   const ended = features.filter(
     ({ properties: p }) =>
-      p.kind === 'place' && p.endYear === year && !replaced.has(p.placeId),
+      p.kind === "place" && p.endYear === year && !replaced.has(p.placeId),
   );
   return { started, ended };
 }
@@ -1141,45 +1230,68 @@ export function formatYear(year) {
 **`src/lib/time.test.js`**
 
 ```js
-import { describe, expect, it } from 'vitest';
-import { buildSteps, changesIn, formatYear, isVisible } from './time';
+import { describe, expect, it } from "vitest";
+import { buildSteps, changesIn, formatYear, isVisible } from "./time";
 
-const make = (properties) => ({ type: 'Feature', properties });
-const oldBridge = make({ id: 'a', kind: 'place', placeId: 'bridge', startYear: 1170, endYear: 1342 });
-const newBridge = make({ id: 'b', kind: 'place', placeId: 'bridge', startYear: 1357, endYear: null });
-const event = make({ id: 'c', kind: 'event', startYear: 1618, endYear: null });
+const make = (properties) => ({ type: "Feature", properties });
+const oldBridge = make({
+  id: "a",
+  kind: "place",
+  placeId: "bridge",
+  startYear: 1170,
+  endYear: 1342,
+});
+const newBridge = make({
+  id: "b",
+  kind: "place",
+  placeId: "bridge",
+  startYear: 1357,
+  endYear: null,
+});
+const event = make({ id: "c", kind: "event", startYear: 1618, endYear: null });
 
-describe('isVisible', () => {
-  it('shows a place from its start year until the year it ends', () => {
+describe("isVisible", () => {
+  it("shows a place from its start year until the year it ends", () => {
     expect(isVisible(oldBridge.properties, 1169)).toBe(false);
     expect(isVisible(oldBridge.properties, 1170)).toBe(true);
     expect(isVisible(oldBridge.properties, 1341)).toBe(true);
     expect(isVisible(oldBridge.properties, 1342)).toBe(false);
   });
-  it('shows an event only in its own year', () => {
+  it("shows an event only in its own year", () => {
     expect(isVisible(event.properties, 1617)).toBe(false);
     expect(isVisible(event.properties, 1618)).toBe(true);
     expect(isVisible(event.properties, 1619)).toBe(false);
   });
-  it('shows everything when no year is chosen', () => {
+  it("shows everything when no year is chosen", () => {
     expect(isVisible(oldBridge.properties, null)).toBe(true);
     expect(isVisible(newBridge.properties, null)).toBe(true);
     expect(isVisible(event.properties, null)).toBe(true);
   });
 });
 
-it('builds one step per year of change', () => {
-  expect(buildSteps([event, newBridge, oldBridge])).toEqual([1170, 1342, 1357, 1618]);
+it("builds one step per year of change", () => {
+  expect(buildSteps([event, newBridge, oldBridge])).toEqual([
+    1170, 1342, 1357, 1618,
+  ]);
 });
 
-it('reports endings, but not when a new phase replaces the old one', () => {
+it("reports endings, but not when a new phase replaces the old one", () => {
   expect(changesIn([oldBridge, newBridge], 1342).ended).toEqual([oldBridge]);
-  const phase2 = make({ id: 'd', kind: 'place', placeId: 'bridge', startYear: 1342, endYear: null });
-  expect(changesIn([oldBridge, phase2], 1342)).toEqual({ started: [phase2], ended: [] });
+  const phase2 = make({
+    id: "d",
+    kind: "place",
+    placeId: "bridge",
+    startYear: 1342,
+    endYear: null,
+  });
+  expect(changesIn([oldBridge, phase2], 1342)).toEqual({
+    started: [phase2],
+    ended: [],
+  });
 });
 
-it('formats years before the common era', () => {
-  expect(formatYear(-50)).toBe('50 BCE');
+it("formats years before the common era", () => {
+  expect(formatYear(-50)).toBe("50 BCE");
 });
 ```
 
@@ -1187,10 +1299,17 @@ it('formats years before the common era', () => {
 
 ```js
 function corners(features) {
-  const numbers = features.flatMap((f) => f.geometry.coordinates.flat(Infinity));
+  const numbers = features.flatMap((f) =>
+    f.geometry.coordinates.flat(Infinity),
+  );
   const lngs = numbers.filter((_, i) => i % 2 === 0);
   const lats = numbers.filter((_, i) => i % 2 === 1);
-  return [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
+  return [
+    Math.min(...lngs),
+    Math.min(...lats),
+    Math.max(...lngs),
+    Math.max(...lats),
+  ];
 }
 
 // The box around one or more features: [west, south, east, north].
@@ -1200,7 +1319,7 @@ export function boundsOf(features) {
 
 // The middle of a feature's box: good enough to place a popup.
 export function centerOf(feature) {
-  if (feature.geometry.type === 'Point') return feature.geometry.coordinates;
+  if (feature.geometry.type === "Point") return feature.geometry.coordinates;
   const [west, south, east, north] = corners([feature]);
   return [(west + east) / 2, (south + north) / 2];
 }
@@ -1209,7 +1328,7 @@ export function centerOf(feature) {
 **`src/lib/camera.js`** (works out each story step's view, from `focus` and `camera`)
 
 ```js
-import { boundsOf } from './geometry';
+import { boundsOf } from "./geometry";
 
 // How close the map zooms when it fits itself around features.
 const FIT = { padding: 80, maxZoom: 15 };
@@ -1223,7 +1342,9 @@ const FIT = { padding: 80, maxZoom: 15 };
 // Returns settings for map.flyTo(), or null to leave the map where it is.
 export function viewFor(map, entry, features, fallbackBounds = null) {
   const camera = entry.camera ?? {};
-  const targets = features.filter((f) => entry.focus?.includes(f.properties.id));
+  const targets = features.filter((f) =>
+    entry.focus?.includes(f.properties.id),
+  );
   const bounds = targets.length > 0 ? boundsOf(targets) : fallbackBounds;
   const fitted = bounds ? map.cameraForBounds(bounds, FIT) : null;
 
@@ -1231,7 +1352,10 @@ export function viewFor(map, entry, features, fallbackBounds = null) {
 
   // Without features to fit, start from the current view, so a step can
   // change only the zoom or only the angle.
-  const start = fitted ?? { center: map.getCenter().toArray(), zoom: map.getZoom() };
+  const start = fitted ?? {
+    center: map.getCenter().toArray(),
+    zoom: map.getZoom(),
+  };
   return {
     center: camera.center ?? start.center,
     zoom: camera.zoom ?? start.zoom,
@@ -1256,8 +1380,8 @@ export function currentCamera(map) {
 **`src/lib/camera.test.js`**
 
 ```js
-import { describe, expect, it } from 'vitest';
-import { viewFor } from './camera';
+import { describe, expect, it } from "vitest";
+import { viewFor } from "./camera";
 
 // A stand-in for a Mapbox map: fitting always gives the same answer.
 const map = {
@@ -1265,24 +1389,41 @@ const map = {
   getCenter: () => ({ toArray: () => [14.42, 50.08] }),
   getZoom: () => 12,
 };
-const castle = { properties: { id: 'castle' }, geometry: { type: 'Point', coordinates: [14.4, 50.09] } };
+const castle = {
+  properties: { id: "castle" },
+  geometry: { type: "Point", coordinates: [14.4, 50.09] },
+};
 
-describe('viewFor', () => {
-  it('fits the map around the focus features', () => {
-    expect(viewFor(map, { focus: ['castle'] }, [castle])).toEqual({ center: [14.4, 50.09], zoom: 15, bearing: 0, pitch: 0 });
+describe("viewFor", () => {
+  it("fits the map around the focus features", () => {
+    expect(viewFor(map, { focus: ["castle"] }, [castle])).toEqual({
+      center: [14.4, 50.09],
+      zoom: 15,
+      bearing: 0,
+      pitch: 0,
+    });
   });
-  it('lets camera settings override the fit', () => {
-    const entry = { focus: ['castle'], camera: { zoom: 16.5, pitch: 45 } };
-    expect(viewFor(map, entry, [castle])).toEqual({ center: [14.4, 50.09], zoom: 16.5, bearing: 0, pitch: 45 });
+  it("lets camera settings override the fit", () => {
+    const entry = { focus: ["castle"], camera: { zoom: 16.5, pitch: 45 } };
+    expect(viewFor(map, entry, [castle])).toEqual({
+      center: [14.4, 50.09],
+      zoom: 16.5,
+      bearing: 0,
+      pitch: 45,
+    });
   });
-  it('can change only the zoom, from the current view', () => {
-    expect(viewFor(map, { focus: [], camera: { zoom: 14 } }, [castle])).toEqual({ center: [14.42, 50.08], zoom: 14, bearing: 0, pitch: 0 });
+  it("can change only the zoom, from the current view", () => {
+    expect(viewFor(map, { focus: [], camera: { zoom: 14 } }, [castle])).toEqual(
+      { center: [14.42, 50.08], zoom: 14, bearing: 0, pitch: 0 },
+    );
   });
-  it('leaves the map alone when nothing is set', () => {
+  it("leaves the map alone when nothing is set", () => {
     expect(viewFor(map, { focus: [] }, [castle])).toBeNull();
   });
-  it('uses the fallback area for the introduction', () => {
-    expect(viewFor(map, { title: 'Intro' }, [castle], [14.3, 50, 14.5, 50.1]).zoom).toBe(15);
+  it("uses the fallback area for the introduction", () => {
+    expect(
+      viewFor(map, { title: "Intro" }, [castle], [14.3, 50, 14.5, 50.1]).zoom,
+    ).toBe(15);
   });
 });
 ```
@@ -1294,7 +1435,7 @@ Run `npx vitest run`. All eleven tests should pass.
 **`src/hooks/useMapData.js`**
 
 ```js
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 async function getJson(url) {
   const response = await fetch(url);
@@ -1325,7 +1466,10 @@ export function useMapData(slug) {
       .then(([config, story, content, ...collections]) => {
         if (cancelled) return;
         const features = collections.flatMap((c) => c.features);
-        setState({ data: { base, config, story, content, features }, error: null });
+        setState({
+          data: { base, config, story, content, features },
+          error: null,
+        });
       })
       .catch((error) => {
         if (!cancelled) setState({ data: null, error });
@@ -1343,7 +1487,7 @@ export function useMapData(slug) {
 **`src/hooks/useTimeline.js`**
 
 ```js
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 // Moves through a list of years. index === null means the start: the story's introduction.
 export function useTimeline(steps, delay = 8000) {
@@ -1386,7 +1530,7 @@ export function useTimeline(steps, delay = 8000) {
 **`src/hooks/useUserLocation.js`**
 
 ```js
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 // The visitor's GPS position, only while they have switched it on.
 // It stays in the browser: it is never saved or sent anywhere.
@@ -1398,19 +1542,23 @@ export function useUserLocation() {
   useEffect(() => {
     if (!on) return;
     if (!navigator.geolocation) {
-      setError('This browser cannot share your location.');
+      setError("This browser cannot share your location.");
       return;
     }
     const id = navigator.geolocation.watchPosition(
       ({ coords }) => {
         setError(null);
-        setPosition({ lng: coords.longitude, lat: coords.latitude, accuracy: coords.accuracy });
+        setPosition({
+          lng: coords.longitude,
+          lat: coords.latitude,
+          accuracy: coords.accuracy,
+        });
       },
       (e) =>
         setError(
           e.code === e.PERMISSION_DENIED
-            ? 'Location is blocked. Allow it for this site in your browser settings.'
-            : 'Your location could not be found right now.',
+            ? "Location is blocked. Allow it for this site in your browser settings."
+            : "Your location could not be found right now.",
         ),
       { enableHighAccuracy: true, maximumAge: 10000 },
     );
@@ -1434,21 +1582,23 @@ The visitor's location is used only to draw the blue dot. It never leaves their 
 **`src/hooks/useSpeech.js`**
 
 ```js
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from "react";
 
 // Reads text aloud with the voice built into the visitor's device
 // (the browser's speech synthesis). No sound files and no extra cost.
-const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
+const supported = typeof window !== "undefined" && "speechSynthesis" in window;
 
 // Written shorthand that sounds wrong read aloud: "c. 1170 – 1342".
 function forSpeech(text) {
-  return text.replace(/\bc\.\s*/g, 'circa ').replace(/\s*[–—]\s*/g, ' to ');
+  return text.replace(/\bc\.\s*/g, "circa ").replace(/\s*[–—]\s*/g, " to ");
 }
 
 // Some browsers stop reading long text partway through,
 // so the text is read one sentence at a time.
 function sentences(text) {
-  return (text.match(/[^.!?]+[.!?]*/g) ?? [text]).map((s) => s.trim()).filter(Boolean);
+  return (text.match(/[^.!?]+[.!?]*/g) ?? [text])
+    .map((s) => s.trim())
+    .filter(Boolean);
 }
 
 export function useSpeech() {
@@ -1466,7 +1616,7 @@ export function useSpeech() {
 
     parts.forEach((part, i) => {
       const utterance = new SpeechSynthesisUtterance(part);
-      utterance.lang = 'en';
+      utterance.lang = "en";
       utterance.onerror = done;
       if (i === parts.length - 1) utterance.onend = done;
       speechSynthesis.speak(utterance);
@@ -1489,13 +1639,13 @@ Read-aloud uses the voice built into the visitor's phone or computer (the browse
 **`src/hooks/useItinerary.js`**
 
 ```js
-import { useEffect, useState } from 'react';
+import { useEffect, useState } from "react";
 
 // The visitor's itinerary for one map: a list of feature ids, in the order added.
 // It is saved in this browser only, so it survives a page reload.
 function load(key, knownIds) {
   try {
-    const saved = JSON.parse(localStorage.getItem(key) ?? '[]');
+    const saved = JSON.parse(localStorage.getItem(key) ?? "[]");
     return saved.filter((id) => knownIds.has(id)); // drop features that no longer exist
   } catch {
     return [];
@@ -1504,7 +1654,9 @@ function load(key, knownIds) {
 
 export function useItinerary(slug, features) {
   const key = `itinerary:${slug}`;
-  const [ids, setIds] = useState(() => load(key, new Set(features.map((f) => f.properties.id))));
+  const [ids, setIds] = useState(() =>
+    load(key, new Set(features.map((f) => f.properties.id))),
+  );
 
   useEffect(() => {
     try {
@@ -1517,7 +1669,10 @@ export function useItinerary(slug, features) {
   return {
     ids,
     has: (id) => ids.includes(id),
-    toggle: (id) => setIds((list) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id])),
+    toggle: (id) =>
+      setIds((list) =>
+        list.includes(id) ? list.filter((x) => x !== id) : [...list, id],
+      ),
     remove: (id) => setIds((list) => list.filter((x) => x !== id)),
     clear: () => setIds([]),
   };
@@ -1533,84 +1688,84 @@ The slider steps through the years listed in the map's `story.json`. Before the 
 **`src/components/layers.js`**
 
 ```js
-import { CATEGORIES } from '../lib/categories';
+import { CATEGORIES } from "../lib/categories";
 
-const HIGHLIGHT = '#ffd400';
+const HIGHLIGHT = "#ffd400";
 
 const categoryColor = [
-  'match',
-  ['get', 'category'],
+  "match",
+  ["get", "category"],
   ...Object.entries(CATEGORIES).flatMap(([key, { color }]) => [key, color]),
-  '#888888',
+  "#888888",
 ];
 
 // Layers the user can click.
-export const CLICKABLE = ['points', 'lines-hit', 'polygons-fill'];
+export const CLICKABLE = ["points", "lines-hit", "polygons-fill"];
 
 // Layers are drawn in this order: first at the bottom, last on top.
 export function buildLayers(selectedId) {
   const ifSelected = (yes, no) => [
-    'case',
-    ['==', ['get', 'id'], selectedId ?? ''],
+    "case",
+    ["==", ["get", "id"], selectedId ?? ""],
     yes,
     no,
   ];
   const color = ifSelected(HIGHLIGHT, categoryColor);
-  const only = (type) => ['==', ['geometry-type'], type];
+  const only = (type) => ["==", ["geometry-type"], type];
 
   return [
     {
-      id: 'polygons-fill',
-      type: 'fill',
-      filter: only('Polygon'),
-      paint: { 'fill-color': color, 'fill-opacity': ifSelected(0.45, 0.2) },
+      id: "polygons-fill",
+      type: "fill",
+      filter: only("Polygon"),
+      paint: { "fill-color": color, "fill-opacity": ifSelected(0.45, 0.2) },
     },
     {
-      id: 'polygons-outline',
-      type: 'line',
-      filter: only('Polygon'),
-      paint: { 'line-color': color, 'line-width': ifSelected(4, 2) },
+      id: "polygons-outline",
+      type: "line",
+      filter: only("Polygon"),
+      paint: { "line-color": color, "line-width": ifSelected(4, 2) },
     },
     {
-      id: 'lines',
-      type: 'line',
-      filter: only('LineString'),
-      layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: { 'line-color': color, 'line-width': ifSelected(8, 5) },
+      id: "lines",
+      type: "line",
+      filter: only("LineString"),
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: { "line-color": color, "line-width": ifSelected(8, 5) },
     },
     {
       // Invisible and wide, so thin lines are easy to click or tap.
-      id: 'lines-hit',
-      type: 'line',
-      filter: only('LineString'),
-      paint: { 'line-color': '#000000', 'line-opacity': 0, 'line-width': 20 },
+      id: "lines-hit",
+      type: "line",
+      filter: only("LineString"),
+      paint: { "line-color": "#000000", "line-opacity": 0, "line-width": 20 },
     },
     {
-      id: 'points',
-      type: 'circle',
-      filter: only('Point'),
+      id: "points",
+      type: "circle",
+      filter: only("Point"),
       paint: {
-        'circle-color': color,
-        'circle-radius': ifSelected(11, 8),
-        'circle-stroke-color': '#ffffff',
-        'circle-stroke-width': 2,
+        "circle-color": color,
+        "circle-radius": ifSelected(11, 8),
+        "circle-stroke-color": "#ffffff",
+        "circle-stroke-width": 2,
       },
     },
     {
-      id: 'point-labels',
-      type: 'symbol',
-      filter: only('Point'),
+      id: "point-labels",
+      type: "symbol",
+      filter: only("Point"),
       layout: {
-        'text-field': ['get', 'name'],
-        'text-size': 13,
-        'text-anchor': 'top',
-        'text-offset': [0, 0.9],
-        'text-optional': true,
+        "text-field": ["get", "name"],
+        "text-size": 13,
+        "text-anchor": "top",
+        "text-offset": [0, 0.9],
+        "text-optional": true,
       },
       paint: {
-        'text-color': '#222222',
-        'text-halo-color': '#ffffff',
-        'text-halo-width': 1.5,
+        "text-color": "#222222",
+        "text-halo-color": "#ffffff",
+        "text-halo-width": 1.5,
       },
     },
   ];
@@ -1620,15 +1775,31 @@ export function buildLayers(selectedId) {
 **`src/components/MapView.jsx`**
 
 ```jsx
-import { useMemo } from 'react';
-import Map, { Layer, NavigationControl, ScaleControl, Source } from 'react-map-gl/mapbox';
-import 'mapbox-gl/dist/mapbox-gl.css';
-import { buildLayers, CLICKABLE } from './layers';
+import { useMemo } from "react";
+import Map, {
+  Layer,
+  NavigationControl,
+  ScaleControl,
+  Source,
+} from "react-map-gl/mapbox";
+import "mapbox-gl/dist/mapbox-gl.css";
+import { buildLayers, CLICKABLE } from "./layers";
 
 const TOKEN = import.meta.env.VITE_MAPBOX_TOKEN;
 
-export default function MapView({ mapRef, bounds, features, basemap, selectedId, onSelect, children }) {
-  const collection = useMemo(() => ({ type: 'FeatureCollection', features }), [features]);
+export default function MapView({
+  mapRef,
+  bounds,
+  features,
+  basemap,
+  selectedId,
+  onSelect,
+  children,
+}) {
+  const collection = useMemo(
+    () => ({ type: "FeatureCollection", features }),
+    [features],
+  );
   const layers = useMemo(() => buildLayers(selectedId), [selectedId]);
 
   function handleClick(event) {
@@ -1636,7 +1807,9 @@ export default function MapView({ mapRef, bounds, features, basemap, selectedId,
     if (!hit) return onSelect(null);
     // Points: anchor to the point itself. Lines and polygons: where you clicked.
     const at =
-      hit.geometry.type === 'Point' ? hit.geometry.coordinates : event.lngLat.toArray();
+      hit.geometry.type === "Point"
+        ? hit.geometry.coordinates
+        : event.lngLat.toArray();
     // Every feature under the click, top first, each once. Phases of one place
     // often sit on the same spot, so the popup can offer the others.
     const ids = [...new Set(event.features.map((f) => f.properties.id))];
@@ -1651,7 +1824,7 @@ export default function MapView({ mapRef, bounds, features, basemap, selectedId,
       mapboxAccessToken={TOKEN}
       interactiveLayerIds={CLICKABLE}
       onClick={handleClick}
-      style={{ width: '100%', height: '100%' }}
+      style={{ width: "100%", height: "100%" }}
     >
       <NavigationControl position="bottom-right" />
       <ScaleControl />
@@ -1677,18 +1850,31 @@ export default function MapView({ mapRef, bounds, features, basemap, selectedId,
 **`src/components/FeaturePopup.jsx`**
 
 ```jsx
-import { useState } from 'react';
-import { Popup } from 'react-map-gl/mapbox';
-import { useSpeech } from '../hooks/useSpeech';
-import { formatYear } from '../lib/time';
+import { useState } from "react";
+import { Popup } from "react-map-gl/mapbox";
+import { useSpeech } from "../hooks/useSpeech";
+import { formatYear } from "../lib/time";
 
 function dateText({ kind, startYear, endYear, dateLabel }) {
   if (dateLabel) return dateLabel;
-  if (endYear != null) return `${formatYear(startYear)} – ${formatYear(endYear)}`;
-  return kind === 'event' ? formatYear(startYear) : `From ${formatYear(startYear)}`;
+  if (endYear != null)
+    return `${formatYear(startYear)} – ${formatYear(endYear)}`;
+  return kind === "event"
+    ? formatYear(startYear)
+    : `From ${formatYear(startYear)}`;
 }
 
-export default function FeaturePopup({ feature, content, base, at, alsoHere = [], onSwitch, inItinerary, onToggleItinerary, onClose }) {
+export default function FeaturePopup({
+  feature,
+  content,
+  base,
+  at,
+  alsoHere = [],
+  onSwitch,
+  inItinerary,
+  onToggleItinerary,
+  onClose,
+}) {
   const [photo, setPhoto] = useState(0);
   const { name } = feature.properties;
   const { description, images = [], sources = [], visit } = content ?? {};
@@ -1707,22 +1893,34 @@ export default function FeaturePopup({ feature, content, base, at, alsoHere = []
   }
 
   return (
-    <Popup longitude={at[0]} latitude={at[1]} onClose={onClose} closeOnClick={false} maxWidth="340px">
+    <Popup
+      longitude={at[0]}
+      latitude={at[1]}
+      onClose={onClose}
+      closeOnClick={false}
+      maxWidth="340px"
+    >
       <article className="popup">
         <h2>{name}</h2>
         <p className="muted">{dateText(feature.properties)}</p>
         <div className="row popup-actions">
-          <button className="itinerary-button" aria-pressed={inItinerary} onClick={onToggleItinerary}>
-            {inItinerary ? '✓ In your itinerary (remove)' : '+ Add to itinerary'}
+          <button
+            className="itinerary-button"
+            aria-pressed={inItinerary}
+            onClick={onToggleItinerary}
+          >
+            {inItinerary
+              ? "✓ In your itinerary (remove)"
+              : "+ Add to itinerary"}
           </button>
           {speech.supported && description && (
             <button
               className="listen-button"
               aria-pressed={speech.speaking}
-              aria-label={speech.speaking ? 'Stop reading aloud' : 'Read aloud'}
+              aria-label={speech.speaking ? "Stop reading aloud" : "Read aloud"}
               onClick={speech.speaking ? speech.stop : listen}
             >
-              {speech.speaking ? '■ Stop' : '🔊 Listen'}
+              {speech.speaking ? "■ Stop" : "🔊 Listen"}
             </button>
           )}
         </div>
@@ -1731,30 +1929,58 @@ export default function FeaturePopup({ feature, content, base, at, alsoHere = []
           <figure>
             <img src={`${base}/images/${image.file}`} alt={image.caption} />
             <figcaption>
-              <strong>{image.type === 'historical' ? 'Historical' : 'Modern'}:</strong>{' '}
-              {image.caption} <span className="muted">({image.credit}, {image.license})</span>
+              <strong>
+                {image.type === "historical" ? "Historical" : "Modern"}:
+              </strong>{" "}
+              {image.caption}{" "}
+              <span className="muted">
+                ({image.credit}, {image.license})
+              </span>
             </figcaption>
             {images.length > 1 && (
               <div className="row">
-                <button disabled={photo === 0} onClick={() => setPhoto(photo - 1)}>Previous</button>
-                <span>{photo + 1} / {images.length}</span>
-                <button disabled={photo === images.length - 1} onClick={() => setPhoto(photo + 1)}>Next</button>
+                <button
+                  disabled={photo === 0}
+                  onClick={() => setPhoto(photo - 1)}
+                >
+                  Previous
+                </button>
+                <span>
+                  {photo + 1} / {images.length}
+                </span>
+                <button
+                  disabled={photo === images.length - 1}
+                  onClick={() => setPhoto(photo + 1)}
+                >
+                  Next
+                </button>
               </div>
             )}
           </figure>
         )}
 
-        <p>{description ?? 'No description yet.'}</p>
-        {visit && <p><strong>Visiting:</strong> {visit}</p>}
-        {sources.length > 0 && <p className="muted">Sources: {sources.join('; ')}</p>}
+        <p>{description ?? "No description yet."}</p>
+        {visit && (
+          <p>
+            <strong>Visiting:</strong> {visit}
+          </p>
+        )}
+        {sources.length > 0 && (
+          <p className="muted">Sources: {sources.join("; ")}</p>
+        )}
 
         {alsoHere.length > 0 && (
           <p className="also-here">
-            Also here:{' '}
+            Also here:{" "}
             {alsoHere.map((f, i) => (
               <span key={f.properties.id}>
-                {i > 0 && ', '}
-                <button className="link" onClick={() => onSwitch(f.properties.id)}>{f.properties.name}</button>
+                {i > 0 && ", "}
+                <button
+                  className="link"
+                  onClick={() => onSwitch(f.properties.id)}
+                >
+                  {f.properties.name}
+                </button>
               </span>
             ))}
           </p>
@@ -1774,7 +2000,7 @@ The popup works the same in both modes. "Also here" lists other features at the 
 **`src/components/StoryPane.jsx`**
 
 ```jsx
-import { changesIn, formatYear } from '../lib/time';
+import { changesIn, formatYear } from "../lib/time";
 
 // Does this entry move the map? The introduction always shows the whole area.
 function hasView(entry, step) {
@@ -1782,10 +2008,20 @@ function hasView(entry, step) {
 }
 
 // The narrative beside the map, shown in chronology mode. It follows the time slider.
-export default function StoryPane({ story, step, eras, features, onPick, onReturnToView }) {
+export default function StoryPane({
+  story,
+  step,
+  eras,
+  features,
+  onPick,
+  onReturnToView,
+}) {
   const entry = step ?? story.intro;
-  const era = step && eras.find((e) => step.year >= e.startYear && step.year < e.endYear);
-  const { started, ended } = step ? changesIn(features, step.year) : { started: [], ended: [] };
+  const era =
+    step && eras.find((e) => step.year >= e.startYear && step.year < e.endYear);
+  const { started, ended } = step
+    ? changesIn(features, step.year)
+    : { started: [], ended: [] };
 
   return (
     <aside className="story" aria-live="polite">
@@ -1801,10 +2037,16 @@ export default function StoryPane({ story, step, eras, features, onPick, onRetur
       ))}
 
       {hasView(entry, step) && (
-        <button className="return-view" onClick={onReturnToView}>Return to this view</button>
+        <button className="return-view" onClick={onReturnToView}>
+          Return to this view
+        </button>
       )}
 
-      {!step && <p className="muted">Move the time slider, or press Next, to step through the history.</p>}
+      {!step && (
+        <p className="muted">
+          Move the time slider, or press Next, to step through the history.
+        </p>
+      )}
 
       {(started.length > 0 || ended.length > 0) && (
         <section className="story-changes">
@@ -1812,11 +2054,16 @@ export default function StoryPane({ story, step, eras, features, onPick, onRetur
           <ul>
             {started.map((f) => (
               <li key={f.properties.id}>
-                New: <button className="link" onClick={() => onPick(f)}>{f.properties.name}</button>
+                New:{" "}
+                <button className="link" onClick={() => onPick(f)}>
+                  {f.properties.name}
+                </button>
               </li>
             ))}
             {ended.map((f) => (
-              <li key={f.properties.id} className="muted">Gone: {f.properties.name}</li>
+              <li key={f.properties.id} className="muted">
+                Gone: {f.properties.name}
+              </li>
             ))}
           </ul>
         </section>
@@ -1831,7 +2078,7 @@ The pane appears only in chronology mode. It shows the introduction first, then 
 **`src/components/TimelineControls.jsx`**
 
 ```jsx
-import { formatYear } from '../lib/time';
+import { formatYear } from "../lib/time";
 
 // The time slider at the bottom of the map, shown in chronology mode.
 export default function TimelineControls({ timeline, steps }) {
@@ -1841,8 +2088,12 @@ export default function TimelineControls({ timeline, steps }) {
   return (
     <section className="panel timeline" aria-label="Time slider">
       <div className="row">
-        <strong className="year">{atStart ? 'Introduction' : formatYear(year)}</strong>
-        <span className="muted">{atStart ? '' : `Step ${index + 1} of ${steps.length}`}</span>
+        <strong className="year">
+          {atStart ? "Introduction" : formatYear(year)}
+        </strong>
+        <span className="muted">
+          {atStart ? "" : `Step ${index + 1} of ${steps.length}`}
+        </span>
       </div>
 
       {/* The far left of the slider is the introduction, then one stop per story year. */}
@@ -1864,9 +2115,15 @@ export default function TimelineControls({ timeline, steps }) {
       </div>
 
       <div className="row">
-        <button onClick={timeline.previous} disabled={atStart}>Back</button>
-        <button onClick={isPlaying ? timeline.pause : timeline.play}>{isPlaying ? 'Pause' : 'Play'}</button>
-        <button onClick={timeline.next} disabled={index === last}>Next</button>
+        <button onClick={timeline.previous} disabled={atStart}>
+          Back
+        </button>
+        <button onClick={isPlaying ? timeline.pause : timeline.play}>
+          {isPlaying ? "Pause" : "Play"}
+        </button>
+        <button onClick={timeline.next} disabled={index === last}>
+          Next
+        </button>
       </div>
     </section>
   );
@@ -1878,27 +2135,46 @@ The slider appears only in chronology mode. Its far left is the introduction, an
 **`src/components/ItineraryPanel.jsx`**
 
 ```jsx
-import { CATEGORIES } from '../lib/categories';
-import { formatYear } from '../lib/time';
+import { CATEGORIES } from "../lib/categories";
+import { formatYear } from "../lib/time";
 
 // The visitor's list of places to see, in a panel over the map.
-export default function ItineraryPanel({ itinerary, features, visibleIds, year, onlyItinerary, onOnlyItinerary, onPick, onClose }) {
-  const items = itinerary.ids.map((id) => features.find((f) => f.properties.id === id));
+export default function ItineraryPanel({
+  itinerary,
+  features,
+  visibleIds,
+  year,
+  onlyItinerary,
+  onOnlyItinerary,
+  onPick,
+  onClose,
+}) {
+  const items = itinerary.ids.map((id) =>
+    features.find((f) => f.properties.id === id),
+  );
   const hidden = items.filter((f) => !visibleIds.has(f.properties.id)).length;
 
   return (
     <section className="panel itinerary" aria-label="Itinerary">
       <div className="row spread">
         <h2>Your itinerary</h2>
-        <button onClick={onClose} aria-label="Close itinerary">✕</button>
+        <button onClick={onClose} aria-label="Close itinerary">
+          ✕
+        </button>
       </div>
 
       {items.length === 0 ? (
-        <p className="muted">Click a feature on the map, then "Add to itinerary" in its popup.</p>
+        <p className="muted">
+          Click a feature on the map, then "Add to itinerary" in its popup.
+        </p>
       ) : (
         <>
           <label className="row">
-            <input type="checkbox" checked={onlyItinerary} onChange={(e) => onOnlyItinerary(e.target.checked)} />
+            <input
+              type="checkbox"
+              checked={onlyItinerary}
+              onChange={(e) => onOnlyItinerary(e.target.checked)}
+            />
             Show only my itinerary on the map
           </label>
 
@@ -1907,15 +2183,27 @@ export default function ItineraryPanel({ itinerary, features, visibleIds, year, 
               const onMap = visibleIds.has(f.properties.id);
               return (
                 <li key={f.properties.id}>
-                  <span className="swatch" style={{ background: CATEGORIES[f.properties.category]?.color }} />
+                  <span
+                    className="swatch"
+                    style={{
+                      background: CATEGORIES[f.properties.category]?.color,
+                    }}
+                  />
                   <span className="grow">
                     {onMap ? (
-                      <button className="link" onClick={() => onPick(f)}>{f.properties.name}</button>
+                      <button className="link" onClick={() => onPick(f)}>
+                        {f.properties.name}
+                      </button>
                     ) : (
                       <span className="muted">{f.properties.name}</span>
                     )}
                   </span>
-                  <button onClick={() => itinerary.remove(f.properties.id)} aria-label={`Remove ${f.properties.name}`}>Remove</button>
+                  <button
+                    onClick={() => itinerary.remove(f.properties.id)}
+                    aria-label={`Remove ${f.properties.name}`}
+                  >
+                    Remove
+                  </button>
                 </li>
               );
             })}
@@ -1923,12 +2211,18 @@ export default function ItineraryPanel({ itinerary, features, visibleIds, year, 
 
           {hidden > 0 && (
             <p className="muted">
-              {hidden} {hidden === 1 ? 'item is' : 'items are'} not on the map in {formatYear(year)}. Move the time
-              slider, or leave chronology mode, to see {hidden === 1 ? 'it' : 'them'}.
+              {hidden} {hidden === 1 ? "item is" : "items are"} not on the map
+              in {formatYear(year)}. Move the time slider, or leave chronology
+              mode, to see {hidden === 1 ? "it" : "them"}.
             </p>
           )}
 
-          <button onClick={() => { if (confirm('Remove everything from your itinerary?')) itinerary.clear(); }}>
+          <button
+            onClick={() => {
+              if (confirm("Remove everything from your itinerary?"))
+                itinerary.clear();
+            }}
+          >
             Clear itinerary
           </button>
         </>
@@ -1941,8 +2235,8 @@ export default function ItineraryPanel({ itinerary, features, visibleIds, year, 
 **`src/components/LocationButton.jsx`**
 
 ```jsx
-import { useEffect, useRef } from 'react';
-import { Marker } from 'react-map-gl/mapbox';
+import { useEffect, useRef } from "react";
+import { Marker } from "react-map-gl/mapbox";
 
 function isInside([lng, lat], [west, south, east, north]) {
   return lng >= west && lng <= east && lat >= south && lat <= north;
@@ -1953,7 +2247,9 @@ function kmBetween([lng1, lat1], [lng2, lat2]) {
   const rad = Math.PI / 180;
   const a =
     Math.sin(((lat2 - lat1) * rad) / 2) ** 2 +
-    Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(((lng2 - lng1) * rad) / 2) ** 2;
+    Math.cos(lat1 * rad) *
+      Math.cos(lat2 * rad) *
+      Math.sin(((lng2 - lng1) * rad) / 2) ** 2;
   return 12742 * Math.asin(Math.sqrt(a));
 }
 
@@ -1970,13 +2266,16 @@ export function LocationButton({ location, mapRef, bounds }) {
     if (!on) movedTo.current = false;
     else if (inside && !movedTo.current) {
       movedTo.current = true;
-      mapRef.current?.easeTo({ center: here, zoom: Math.max(mapRef.current.getZoom(), 16) });
+      mapRef.current?.easeTo({
+        center: here,
+        zoom: Math.max(mapRef.current.getZoom(), 16),
+      });
     }
   }, [on, inside, here, mapRef]);
 
   let note = null;
   if (error) note = error;
-  else if (on && !position) note = 'Finding your location…';
+  else if (on && !position) note = "Finding your location…";
   else if (position && !inside) {
     const center = [(bounds[0] + bounds[2]) / 2, (bounds[1] + bounds[3]) / 2];
     note = `You are about ${Math.round(kmBetween(here, center)).toLocaleString()} km from this map's area.`;
@@ -1984,8 +2283,12 @@ export function LocationButton({ location, mapRef, bounds }) {
 
   return (
     <div className="locate">
-      <button className="panel locate-button" aria-pressed={on} onClick={location.toggle}>
-        {on ? 'Hide my location' : 'Show my location'}
+      <button
+        className="panel locate-button"
+        aria-pressed={on}
+        onClick={location.toggle}
+      >
+        {on ? "Hide my location" : "Show my location"}
       </button>
       {note && <p className="panel locate-note">{note}</p>}
     </div>
@@ -1997,7 +2300,10 @@ export function LocationDot({ position }) {
   if (!position) return null;
   return (
     <Marker longitude={position.lng} latitude={position.lat}>
-      <div className="user-dot" title={`Your location (accurate to about ${Math.round(position.accuracy)} m)`} />
+      <div
+        className="user-dot"
+        title={`Your location (accurate to about ${Math.round(position.accuracy)} m)`}
+      />
     </Marker>
   );
 }
@@ -2008,8 +2314,8 @@ export function LocationDot({ position }) {
 **`src/components/CopyViewButton.jsx`**
 
 ```jsx
-import { useState } from 'react';
-import { currentCamera } from '../lib/camera';
+import { useState } from "react";
+import { currentCamera } from "../lib/camera";
 
 // For map makers only: appears when running `npm run dev`, never on the live site.
 // Pan, zoom and tilt the map to the view you want for a story step, press this,
@@ -2023,7 +2329,7 @@ export default function CopyViewButton({ mapRef }) {
     try {
       await navigator.clipboard.writeText(text);
     } catch {
-      window.prompt('Copy this into story.json:', text);
+      window.prompt("Copy this into story.json:", text);
     }
     setCopied(true);
     setTimeout(() => setCopied(false), 1500);
@@ -2031,7 +2337,7 @@ export default function CopyViewButton({ mapRef }) {
 
   return (
     <button className="panel copy-view" onClick={copy}>
-      {copied ? 'Copied' : 'Copy map view (dev)'}
+      {copied ? "Copied" : "Copy map view (dev)"}
     </button>
   );
 }
@@ -2049,7 +2355,7 @@ This is the helper for setting step views (Step 10). It only appears while you r
 **`src/components/BasemapSwitcher.jsx`**
 
 ```jsx
-import { BASEMAPS } from '../lib/basemaps';
+import { BASEMAPS } from "../lib/basemaps";
 
 export default function BasemapSwitcher({ value, onChange }) {
   return (
@@ -2057,7 +2363,12 @@ export default function BasemapSwitcher({ value, onChange }) {
       <legend>Basemap</legend>
       {BASEMAPS.map(({ label, url }) => (
         <label key={url}>
-          <input type="radio" name="basemap" checked={value === url} onChange={() => onChange(url)} />
+          <input
+            type="radio"
+            name="basemap"
+            checked={value === url}
+            onChange={() => onChange(url)}
+          />
           {label}
         </label>
       ))}
@@ -2069,7 +2380,7 @@ export default function BasemapSwitcher({ value, onChange }) {
 **`src/components/Legend.jsx`**
 
 ```jsx
-import { CATEGORIES } from '../lib/categories';
+import { CATEGORIES } from "../lib/categories";
 
 // Lists only the categories this map actually uses.
 export default function Legend({ features }) {
@@ -2095,31 +2406,36 @@ export default function Legend({ features }) {
 **`src/pages/MapPage.jsx`**
 
 ```jsx
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useParams } from 'react-router';
-import BasemapSwitcher from '../components/BasemapSwitcher';
-import CopyViewButton from '../components/CopyViewButton';
-import FeaturePopup from '../components/FeaturePopup';
-import ItineraryPanel from '../components/ItineraryPanel';
-import Legend from '../components/Legend';
-import { LocationButton, LocationDot } from '../components/LocationButton';
-import MapView from '../components/MapView';
-import StoryPane from '../components/StoryPane';
-import TimelineControls from '../components/TimelineControls';
-import { useItinerary } from '../hooks/useItinerary';
-import { useMapData } from '../hooks/useMapData';
-import { useTimeline } from '../hooks/useTimeline';
-import { useUserLocation } from '../hooks/useUserLocation';
-import { BASEMAPS } from '../lib/basemaps';
-import { viewFor } from '../lib/camera';
-import { centerOf } from '../lib/geometry';
-import { isVisible } from '../lib/time';
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Link, useParams } from "react-router";
+import BasemapSwitcher from "../components/BasemapSwitcher";
+import CopyViewButton from "../components/CopyViewButton";
+import FeaturePopup from "../components/FeaturePopup";
+import ItineraryPanel from "../components/ItineraryPanel";
+import Legend from "../components/Legend";
+import { LocationButton, LocationDot } from "../components/LocationButton";
+import MapView from "../components/MapView";
+import StoryPane from "../components/StoryPane";
+import TimelineControls from "../components/TimelineControls";
+import { useItinerary } from "../hooks/useItinerary";
+import { useMapData } from "../hooks/useMapData";
+import { useTimeline } from "../hooks/useTimeline";
+import { useUserLocation } from "../hooks/useUserLocation";
+import { BASEMAPS } from "../lib/basemaps";
+import { viewFor } from "../lib/camera";
+import { centerOf } from "../lib/geometry";
+import { isVisible } from "../lib/time";
 
 export default function MapPage() {
   const { slug } = useParams();
   const { data, error } = useMapData(slug);
 
-  if (error) return <p className="message">{error.message}. <Link to="/">All maps</Link></p>;
+  if (error)
+    return (
+      <p className="message">
+        {error.message}. <Link to="/">All maps</Link>
+      </p>
+    );
   if (!data) return <p className="message">Loading…</p>;
   return <HistoryMap key={slug} slug={slug} {...data} />;
 }
@@ -2139,7 +2455,8 @@ function HistoryMap({ slug, base, config, story, content, features }) {
   const steps = useMemo(() => story.steps.map((s) => s.year), [story]);
   const timeline = useTimeline(steps);
   const year = chronology ? timeline.year : null;
-  const step = chronology && timeline.index !== null ? story.steps[timeline.index] : null;
+  const step =
+    chronology && timeline.index !== null ? story.steps[timeline.index] : null;
 
   function toggleChronology() {
     timeline.toStart(); // always begin at the introduction, and stop playing on exit
@@ -2147,12 +2464,20 @@ function HistoryMap({ slug, base, config, story, content, features }) {
   }
 
   // What exists in the chosen year (everything, if no year is chosen).
-  const inYear = useMemo(() => features.filter((f) => isVisible(f.properties, year)), [features, year]);
-  const inYearIds = useMemo(() => new Set(inYear.map((f) => f.properties.id)), [inYear]);
+  const inYear = useMemo(
+    () => features.filter((f) => isVisible(f.properties, year)),
+    [features, year],
+  );
+  const inYearIds = useMemo(
+    () => new Set(inYear.map((f) => f.properties.id)),
+    [inYear],
+  );
 
   // What the map draws: the same, or only itinerary items if that filter is on.
   const filterOn = onlyItinerary && itinerary.ids.length > 0;
-  const visible = filterOn ? inYear.filter((f) => itinerary.has(f.properties.id)) : inYear;
+  const visible = filterOn
+    ? inYear.filter((f) => itinerary.has(f.properties.id))
+    : inYear;
   const visibleById = new Map(visible.map((f) => [f.properties.id, f]));
 
   // Look the feature up in our own data, and only while it is on the map.
@@ -2187,12 +2512,16 @@ function HistoryMap({ slug, base, config, story, content, features }) {
   function pickFeature(feature) {
     const at = centerOf(feature);
     timeline.pause();
-    setSelection({ id: feature.properties.id, at, ids: [feature.properties.id] });
+    setSelection({
+      id: feature.properties.id,
+      at,
+      ids: [feature.properties.id],
+    });
     mapRef.current?.easeTo({ center: at });
   }
 
   return (
-    <main className={chronology ? 'map-page chronology' : 'map-page'}>
+    <main className={chronology ? "map-page chronology" : "map-page"}>
       {chronology && (
         <StoryPane
           story={story}
@@ -2230,14 +2559,22 @@ function HistoryMap({ slug, base, config, story, content, features }) {
           <LocationDot position={location.position} />
         </MapView>
 
-        <LocationButton location={location} mapRef={mapRef} bounds={config.bounds} />
+        <LocationButton
+          location={location}
+          mapRef={mapRef}
+          bounds={config.bounds}
+        />
         <CopyViewButton mapRef={mapRef} />
 
         <header className="panel title">
           <Link to="/">All maps</Link>
           <h1>{config.title}</h1>
-          <button className="mode-button" aria-pressed={chronology} onClick={toggleChronology}>
-            {chronology ? 'Exit chronology mode' : 'Chronology mode'}
+          <button
+            className="mode-button"
+            aria-pressed={chronology}
+            onClick={toggleChronology}
+          >
+            {chronology ? "Exit chronology mode" : "Chronology mode"}
           </button>
         </header>
 
@@ -2253,8 +2590,11 @@ function HistoryMap({ slug, base, config, story, content, features }) {
             onClose={() => setShowItinerary(false)}
           />
         ) : (
-          <button className="panel itinerary-toggle" onClick={() => setShowItinerary(true)}>
-            Itinerary ({itinerary.ids.length}){filterOn && ' · filtered'}
+          <button
+            className="panel itinerary-toggle"
+            onClick={() => setShowItinerary(true)}
+          >
+            Itinerary ({itinerary.ids.length}){filterOn && " · filtered"}
           </button>
         )}
 
@@ -2272,13 +2612,13 @@ function HistoryMap({ slug, base, config, story, content, features }) {
 
 `MapPage` holds the two modes:
 
-| | Exploration mode | Chronology mode |
-|---|---|---|
-| Starts | When the map opens | When you press **Chronology mode** |
-| Features on the map | All of them | Those that exist in the chosen year |
-| Time slider | Hidden | At the bottom of the map |
-| Story pane | Hidden. The map fills the page | Open at the side (below the map on phones) |
-| Popups and itinerary | Yes | Yes |
+|                      | Exploration mode               | Chronology mode                            |
+| -------------------- | ------------------------------ | ------------------------------------------ |
+| Starts               | When the map opens             | When you press **Chronology mode**         |
+| Features on the map  | All of them                    | Those that exist in the chosen year        |
+| Time slider          | Hidden                         | At the bottom of the map                   |
+| Story pane           | Hidden. The map fills the page | Open at the side (below the map on phones) |
+| Popups and itinerary | Yes                            | Yes                                        |
 
 Turning chronology mode on always starts at the introduction. Turning it off stops Play, hides the slider and pane, and brings every feature back. The map is resized each time, because the pane changes the space it has.
 
@@ -2287,17 +2627,19 @@ In chronology mode, `flyToStep` runs each time the step changes. It asks `viewFo
 **`src/pages/Gallery.jsx`**
 
 ```jsx
-import { useEffect, useState } from 'react';
-import { Link } from 'react-router';
+import { useEffect, useState } from "react";
+import { Link } from "react-router";
 
 export default function Gallery() {
   const [maps, setMaps] = useState([]);
 
   useEffect(() => {
     async function load() {
-      const slugs = await fetch('/maps/index.json').then((r) => r.json());
+      const slugs = await fetch("/maps/index.json").then((r) => r.json());
       const configs = await Promise.all(
-        slugs.map((slug) => fetch(`/maps/${slug}/map.json`).then((r) => r.json())),
+        slugs.map((slug) =>
+          fetch(`/maps/${slug}/map.json`).then((r) => r.json()),
+        ),
       );
       setMaps(configs.map((config, i) => ({ ...config, slug: slugs[i] })));
     }
@@ -2321,9 +2663,9 @@ export default function Gallery() {
 **`src/App.jsx`** (replace everything)
 
 ```jsx
-import { Route, Routes } from 'react-router';
-import Gallery from './pages/Gallery';
-import MapPage from './pages/MapPage';
+import { Route, Routes } from "react-router";
+import Gallery from "./pages/Gallery";
+import MapPage from "./pages/MapPage";
 
 export default function App() {
   return (
@@ -2339,13 +2681,13 @@ export default function App() {
 **`src/main.jsx`** (replace everything)
 
 ```jsx
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
-import { BrowserRouter } from 'react-router';
-import App from './App';
-import './index.css';
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router";
+import App from "./App";
+import "./index.css";
 
-createRoot(document.getElementById('root')).render(
+createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
       <App />
@@ -2357,101 +2699,383 @@ createRoot(document.getElementById('root')).render(
 **`src/index.css`** (replace everything)
 
 ```css
-* { box-sizing: border-box; }
-html, body, #root { height: 100%; margin: 0; }
-body { font-family: system-ui, sans-serif; color: #222; }
-h1, h2, h3 { font-family: Georgia, serif; margin: 0; }
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: system-ui, sans-serif;
+  color: #222;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  margin: 0;
+}
 
-.muted { color: #666; font-size: 0.85rem; }
-.message { padding: 2rem; }
-.row { display: flex; align-items: center; gap: 0.5rem; }
-.link { background: none; border: 0; padding: 0; color: #1a5fb4; text-decoration: underline; cursor: pointer; font: inherit; }
+.muted {
+  color: #666;
+  font-size: 0.85rem;
+}
+.message {
+  padding: 2rem;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #1a5fb4;
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+}
 
 /* Exploration mode: the map fills the page.
    Chronology mode: story pane on the left, map on the right. */
-.map-page { display: grid; grid-template-columns: 1fr; height: 100%; }
-.map-page.chronology { grid-template-columns: 380px 1fr; }
-.map-area { position: relative; min-height: 0; }
+.map-page {
+  display: grid;
+  grid-template-columns: 1fr;
+  height: 100%;
+}
+.map-page.chronology {
+  grid-template-columns: 380px 1fr;
+}
+.map-area {
+  position: relative;
+  min-height: 0;
+}
 
-.story { overflow-y: auto; padding: 1rem 1.25rem 2rem; border-right: 1px solid #ddd; background: #fbf8f2; line-height: 1.55; }
-.story h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
-.story-date { margin: 0 0 0.25rem; font-size: 1.1rem; }
-.story-changes { margin-top: 1.25rem; padding-top: 0.75rem; border-top: 1px solid #ddd; font-size: 0.9rem; }
-.story-changes h3 { font-size: 1rem; }
-.story-changes ul { margin: 0.25rem 0; padding-left: 1.25rem; }
+.story {
+  overflow-y: auto;
+  padding: 1rem 1.25rem 2rem;
+  border-right: 1px solid #ddd;
+  background: #fbf8f2;
+  line-height: 1.55;
+}
+.story h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+.story-date {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+.story-changes {
+  margin-top: 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+.story-changes h3 {
+  font-size: 1rem;
+}
+.story-changes ul {
+  margin: 0.25rem 0;
+  padding-left: 1.25rem;
+}
 
-.panel { position: absolute; z-index: 1; background: rgb(255 255 255 / 0.95); border-radius: 8px; padding: 0.75rem 1rem; box-shadow: 0 2px 8px rgb(0 0 0 / 0.2); }
-.title { top: 1rem; left: 1rem; max-width: calc(100% - 2rem); }
-.title h1 { font-size: 1.3rem; margin: 0.15rem 0 0.5rem; }
-.mode-button { font: inherit; font-weight: bold; padding: 0.4rem 0.8rem; cursor: pointer; border-radius: 6px; border: 1px solid #7a5c2e; background: #fff; color: #7a5c2e; }
-.mode-button[aria-pressed='true'] { background: #7a5c2e; color: #fff; }
-.side { top: 1rem; right: 1rem; font-size: 0.85rem; }
-.side fieldset { border: 0; padding: 0; margin: 0 0 0.5rem; }
-.side legend { font-weight: bold; padding: 0; }
-.side label, .legend-item { display: flex; align-items: center; gap: 0.4rem; margin-top: 0.25rem; }
-.swatch { width: 14px; height: 14px; border-radius: 50%; }
+.panel {
+  position: absolute;
+  z-index: 1;
+  background: rgb(255 255 255 / 0.95);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+}
+.title {
+  top: 1rem;
+  left: 1rem;
+  max-width: calc(100% - 2rem);
+}
+.title h1 {
+  font-size: 1.3rem;
+  margin: 0.15rem 0 0.5rem;
+}
+.mode-button {
+  font: inherit;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #7a5c2e;
+  background: #fff;
+  color: #7a5c2e;
+}
+.mode-button[aria-pressed="true"] {
+  background: #7a5c2e;
+  color: #fff;
+}
+.side {
+  top: 1rem;
+  right: 1rem;
+  font-size: 0.85rem;
+}
+.side fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 0.5rem;
+}
+.side legend {
+  font-weight: bold;
+  padding: 0;
+}
+.side label,
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
 
-.timeline { bottom: 2rem; left: 50%; transform: translateX(-50%); width: min(440px, calc(100% - 2rem)); }
-.timeline input { width: 100%; margin-bottom: 0; }
-.timeline .ends { justify-content: space-between; margin-bottom: 0.5rem; }
-.year { font-family: Georgia, serif; font-size: 1.5rem; }
+.timeline {
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(440px, calc(100% - 2rem));
+}
+.timeline input {
+  width: 100%;
+  margin-bottom: 0;
+}
+.timeline .ends {
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.year {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+}
 
-.popup { max-height: 340px; overflow-y: auto; font-size: 0.9rem; line-height: 1.4; }
-.popup h2 { font-size: 1.1rem; padding-right: 1rem; }
-.popup p { margin: 0.4rem 0; }
-.popup figure { margin: 0.5rem 0; }
-.popup img { width: 100%; max-height: 200px; object-fit: cover; border-radius: 4px; }
-.popup figcaption { font-size: 0.8rem; }
-.popup-actions { flex-wrap: wrap; margin: 0.25rem 0; }
-.popup-actions .itinerary-button { margin: 0; }
-.listen-button[aria-pressed='true'] { background: #7a5c2e; color: #fff; border-color: #7a5c2e; }
-.also-here { border-top: 1px solid #ddd; padding-top: 0.4rem; font-size: 0.85rem; }
+.popup {
+  max-height: 340px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.popup h2 {
+  font-size: 1.1rem;
+  padding-right: 1rem;
+}
+.popup p {
+  margin: 0.4rem 0;
+}
+.popup figure {
+  margin: 0.5rem 0;
+}
+.popup img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.popup figcaption {
+  font-size: 0.8rem;
+}
+.popup-actions {
+  flex-wrap: wrap;
+  margin: 0.25rem 0;
+}
+.popup-actions .itinerary-button {
+  margin: 0;
+}
+.listen-button[aria-pressed="true"] {
+  background: #7a5c2e;
+  color: #fff;
+  border-color: #7a5c2e;
+}
+.also-here {
+  border-top: 1px solid #ddd;
+  padding-top: 0.4rem;
+  font-size: 0.85rem;
+}
 
-.gallery { max-width: 720px; margin: 0 auto; padding: 2rem 1rem; }
-.card { display: block; margin-top: 1rem; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; color: inherit; text-decoration: none; }
-.card:hover { border-color: #888; }
+.gallery {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+.card {
+  display: block;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+.card:hover {
+  border-color: #888;
+}
 
 /* Your location, and the dev-only view copier */
-.locate { position: absolute; right: 1rem; bottom: 7.5rem; z-index: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; }
-.locate .panel { position: static; }
-.locate-button { font: inherit; cursor: pointer; padding: 0.45rem 0.8rem; border: 0; }
-.locate-button[aria-pressed='true'] { background: #1a73e8; color: #fff; }
-.locate-note { margin: 0; max-width: 240px; font-size: 0.85rem; padding: 0.5rem 0.75rem; }
-.user-dot { width: 16px; height: 16px; border-radius: 50%; background: #1a73e8; border: 3px solid #fff; box-shadow: 0 0 0 6px rgb(26 115 232 / 0.25); }
-.copy-view { left: 1rem; bottom: 4.5rem; font: inherit; font-size: 0.8rem; cursor: pointer; padding: 0.35rem 0.6rem; border: 1px dashed #999; }
-.return-view { margin: 0.25rem 0 0.75rem; font-size: 0.85rem; }
+.locate {
+  position: absolute;
+  right: 1rem;
+  bottom: 7.5rem;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+.locate .panel {
+  position: static;
+}
+.locate-button {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.45rem 0.8rem;
+  border: 0;
+}
+.locate-button[aria-pressed="true"] {
+  background: #1a73e8;
+  color: #fff;
+}
+.locate-note {
+  margin: 0;
+  max-width: 240px;
+  font-size: 0.85rem;
+  padding: 0.5rem 0.75rem;
+}
+.user-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1a73e8;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 6px rgb(26 115 232 / 0.25);
+}
+.copy-view {
+  left: 1rem;
+  bottom: 4.5rem;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0.35rem 0.6rem;
+  border: 1px dashed #999;
+}
+.return-view {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 0.85rem;
+}
 
 /* Popups sit above the panels */
-.mapboxgl-popup { z-index: 2; }
+.mapboxgl-popup {
+  z-index: 2;
+}
 
 /* Itinerary */
-.itinerary-button { margin: 0.25rem 0; }
-.itinerary-toggle { top: 8.5rem; left: 1rem; font: inherit; font-weight: bold; cursor: pointer; padding: 0.5rem 0.9rem; border: 0; }
-.itinerary { top: 8.5rem; left: 1rem; width: min(320px, calc(100% - 2rem)); max-height: calc(100% - 17rem); overflow-y: auto; font-size: 0.9rem; }
-.itinerary h2 { font-size: 1.1rem; }
-.itinerary ol { padding-left: 1.25rem; }
-.itinerary li { margin: 0.35rem 0; }
-.itinerary li, .itinerary label { display: flex; align-items: center; gap: 0.4rem; }
-.itinerary li .swatch { flex: none; }
-.spread { justify-content: space-between; }
-.grow { flex: 1; }
+.itinerary-button {
+  margin: 0.25rem 0;
+}
+.itinerary-toggle {
+  top: 8.5rem;
+  left: 1rem;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0.5rem 0.9rem;
+  border: 0;
+}
+.itinerary {
+  top: 8.5rem;
+  left: 1rem;
+  width: min(320px, calc(100% - 2rem));
+  max-height: calc(100% - 17rem);
+  overflow-y: auto;
+  font-size: 0.9rem;
+}
+.itinerary h2 {
+  font-size: 1.1rem;
+}
+.itinerary ol {
+  padding-left: 1.25rem;
+}
+.itinerary li {
+  margin: 0.35rem 0;
+}
+.itinerary li,
+.itinerary label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.itinerary li .swatch {
+  flex: none;
+}
+.spread {
+  justify-content: space-between;
+}
+.grow {
+  flex: 1;
+}
 
 /* Phones: map on top, story underneath */
 @media (max-width: 700px) {
-  .map-page.chronology { grid-template-columns: 1fr; grid-template-rows: 60% 40%; }
-  .title { padding: 0.5rem 0.75rem; }
-  .title h1 { font-size: 1.1rem; }
-  .itinerary-toggle, .itinerary { top: 7.25rem; }
-  .map-area { order: -1; }
-  .story { border-right: 0; border-top: 1px solid #ddd; }
-  .side { display: none; }
-  .locate { top: 1rem; bottom: auto; }
-  .locate-note { max-width: 40vw; }
-  .copy-view { display: none; }
-  .itinerary { max-height: calc(100% - 9rem); }
-  .chronology .itinerary { max-height: calc(100% - 15rem); }
-  .timeline { bottom: 1.75rem; padding: 0.5rem 0.75rem; }
-  .mapboxgl-ctrl-group, .mapboxgl-ctrl-scale { display: none; } /* pinch to zoom */
+  .map-page.chronology {
+    grid-template-columns: 1fr;
+    grid-template-rows: 60% 40%;
+  }
+  .title {
+    padding: 0.5rem 0.75rem;
+  }
+  .title h1 {
+    font-size: 1.1rem;
+  }
+  .itinerary-toggle,
+  .itinerary {
+    top: 7.25rem;
+  }
+  .map-area {
+    order: -1;
+  }
+  .story {
+    border-right: 0;
+    border-top: 1px solid #ddd;
+  }
+  .side {
+    display: none;
+  }
+  .locate {
+    top: 1rem;
+    bottom: auto;
+  }
+  .locate-note {
+    max-width: 40vw;
+  }
+  .copy-view {
+    display: none;
+  }
+  .itinerary {
+    max-height: calc(100% - 9rem);
+  }
+  .chronology .itinerary {
+    max-height: calc(100% - 15rem);
+  }
+  .timeline {
+    bottom: 1.75rem;
+    padding: 0.5rem 0.75rem;
+  }
+  .mapboxgl-ctrl-group,
+  .mapboxgl-ctrl-scale {
+    display: none;
+  } /* pinch to zoom */
 }
 ```
 
@@ -2522,18 +3146,22 @@ The checker reads every map folder and catches mistakes that are easy to make by
 
 ```js
 // Checks every map folder for mistakes. Run with: npm run validate
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { CATEGORIES } from '../src/lib/categories.js';
-import { buildSteps, isVisible } from '../src/lib/time.js';
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { CATEGORIES } from "../src/lib/categories.js";
+import { buildSteps, isVisible } from "../src/lib/time.js";
 
-const ROOT = 'public/maps';
-const FILES = { 'points.geojson': 'Point', 'lines.geojson': 'LineString', 'polygons.geojson': 'Polygon' };
+const ROOT = "public/maps";
+const FILES = {
+  "points.geojson": "Point",
+  "lines.geojson": "LineString",
+  "polygons.geojson": "Polygon",
+};
 const errors = [];
 const warnings = [];
 
 function readJson(path) {
   try {
-    return JSON.parse(readFileSync(path, 'utf8'));
+    return JSON.parse(readFileSync(path, "utf8"));
   } catch (error) {
     errors.push(`${path}: ${error.message}`);
     return null;
@@ -2542,20 +3170,24 @@ function readJson(path) {
 
 function checkFeature(feature, where, expectedType, bounds, ids) {
   const p = feature.properties ?? {};
-  const label = `${where} "${p.id ?? 'no id'}"`;
+  const label = `${where} "${p.id ?? "no id"}"`;
   const fail = (message) => errors.push(`${label}: ${message}`);
 
-  if (!p.id) fail('needs an id');
-  else if (ids.has(p.id)) fail('id is used twice');
+  if (!p.id) fail("needs an id");
+  else if (ids.has(p.id)) fail("id is used twice");
   ids.add(p.id);
 
-  if (!p.name) fail('needs a name');
-  if (!['place', 'event'].includes(p.kind)) fail('kind must be "place" or "event"');
+  if (!p.name) fail("needs a name");
+  if (!["place", "event"].includes(p.kind))
+    fail('kind must be "place" or "event"');
   if (!(p.category in CATEGORIES)) fail(`unknown category "${p.category}"`);
-  if (!Number.isInteger(p.startYear)) fail('startYear must be a whole number');
-  if (p.endYear != null && !Number.isInteger(p.endYear)) fail('endYear must be a whole number or null');
-  if (p.endYear != null && p.endYear < p.startYear) fail('ends before it starts');
-  if (p.kind === 'place' && p.endYear === p.startYear) fail('a place cannot start and end in the same year');
+  if (!Number.isInteger(p.startYear)) fail("startYear must be a whole number");
+  if (p.endYear != null && !Number.isInteger(p.endYear))
+    fail("endYear must be a whole number or null");
+  if (p.endYear != null && p.endYear < p.startYear)
+    fail("ends before it starts");
+  if (p.kind === "place" && p.endYear === p.startYear)
+    fail("a place cannot start and end in the same year");
 
   // ArcGIS Pro may save a shape as Multi... even when it has one part. Both work.
   const type = feature.geometry?.type;
@@ -2567,36 +3199,50 @@ function checkFeature(feature, where, expectedType, bounds, ids) {
   for (let i = 0; i < numbers.length; i += 2) {
     const [lng, lat] = [numbers[i], numbers[i + 1]];
     if (lng < west || lng > east || lat < south || lat > north) {
-      return fail(`[${lng}, ${lat}] is outside the map bounds (swapped longitude and latitude?)`);
+      return fail(
+        `[${lng}, ${lat}] is outside the map bounds (swapped longitude and latitude?)`,
+      );
     }
   }
 }
 
 function isText(value) {
-  return Array.isArray(value) && value.length > 0 && value.every((p) => typeof p === 'string' && p);
+  return (
+    Array.isArray(value) &&
+    value.length > 0 &&
+    value.every((p) => typeof p === "string" && p)
+  );
 }
 
 function checkCamera(label, camera, bounds) {
   if (camera == null) return;
   const { center, zoom, bearing, pitch, ...other } = camera;
-  for (const key of Object.keys(other)) errors.push(`${label}: camera has an unknown setting "${key}"`);
+  for (const key of Object.keys(other))
+    errors.push(`${label}: camera has an unknown setting "${key}"`);
   if (center !== undefined) {
     const [lng, lat] = Array.isArray(center) ? center : [];
     const [west, south, east, north] = bounds;
     if (!(lng >= west && lng <= east && lat >= south && lat <= north)) {
-      errors.push(`${label}: camera center must be [longitude, latitude] inside the map bounds`);
+      errors.push(
+        `${label}: camera center must be [longitude, latitude] inside the map bounds`,
+      );
     }
   }
-  if (zoom !== undefined && !(zoom >= 0 && zoom <= 22)) errors.push(`${label}: camera zoom must be 0 to 22`);
-  if (bearing !== undefined && !(bearing >= -360 && bearing <= 360)) errors.push(`${label}: camera bearing must be -360 to 360`);
-  if (pitch !== undefined && !(pitch >= 0 && pitch <= 85)) errors.push(`${label}: camera pitch must be 0 to 85`);
+  if (zoom !== undefined && !(zoom >= 0 && zoom <= 22))
+    errors.push(`${label}: camera zoom must be 0 to 22`);
+  if (bearing !== undefined && !(bearing >= -360 && bearing <= 360))
+    errors.push(`${label}: camera bearing must be -360 to 360`);
+  if (pitch !== undefined && !(pitch >= 0 && pitch <= 85))
+    errors.push(`${label}: camera pitch must be 0 to 85`);
 }
 
 function checkStory(slug, story, features, bounds) {
   if (!story) return;
   const where = `${slug}/story.json`;
   if (!story.intro?.title || !isText(story.intro?.text)) {
-    errors.push(`${where}: intro needs a title and text (a list of paragraphs)`);
+    errors.push(
+      `${where}: intro needs a title and text (a list of paragraphs)`,
+    );
   }
   checkCamera(`${where} intro`, story.intro?.camera, bounds);
   if (!Array.isArray(story.steps) || story.steps.length === 0) {
@@ -2606,20 +3252,27 @@ function checkStory(slug, story, features, bounds) {
   let previous = -Infinity;
   for (const step of story.steps) {
     const label = `${where} step ${step.year}`;
-    if (!Number.isInteger(step.year)) errors.push(`${label}: year must be a whole number`);
-    else if (step.year <= previous) errors.push(`${label}: steps must be in order, each year once`);
+    if (!Number.isInteger(step.year))
+      errors.push(`${label}: year must be a whole number`);
+    else if (step.year <= previous)
+      errors.push(`${label}: steps must be in order, each year once`);
     previous = step.year;
     if (!step.title) errors.push(`${label}: needs a title`);
-    if (!isText(step.text)) errors.push(`${label}: text must be a list of paragraphs`);
+    if (!isText(step.text))
+      errors.push(`${label}: text must be a list of paragraphs`);
     checkCamera(label, step.camera, bounds);
     if (!step.focus?.length && step.camera == null) {
-      warnings.push(`${label}: no focus or camera yet, so the map stays wherever it was`);
+      warnings.push(
+        `${label}: no focus or camera yet, so the map stays wherever it was`,
+      );
     }
     for (const id of step.focus ?? []) {
       const feature = features.find((f) => f.properties?.id === id);
       if (!feature) errors.push(`${label}: focus "${id}" matches no feature`);
       else if (!isVisible(feature.properties, step.year)) {
-        errors.push(`${label}: focus "${id}" is not on the map in ${step.year}`);
+        errors.push(
+          `${label}: focus "${id}" is not on the map in ${step.year}`,
+        );
       }
     }
   }
@@ -2628,7 +3281,9 @@ function checkStory(slug, story, features, bounds) {
   const stepYears = new Set(story.steps.map((s) => s.year));
   for (const year of buildSteps(features)) {
     if (!stepYears.has(year)) {
-      warnings.push(`${slug}: something on the map changes in ${year}, but the story has no step for that year`);
+      warnings.push(
+        `${slug}: something on the map changes in ${year}, but the story has no step for that year`,
+      );
     }
   }
 }
@@ -2639,10 +3294,16 @@ const slugs = readdirSync(ROOT, { withFileTypes: true })
   .filter((entry) => entry.isDirectory())
   .map((entry) => entry.name);
 for (const slug of listed) {
-  if (!slugs.includes(slug)) errors.push(`index.json lists "${slug}", but there is no folder with that name`);
+  if (!slugs.includes(slug))
+    errors.push(
+      `index.json lists "${slug}", but there is no folder with that name`,
+    );
 }
 for (const slug of slugs) {
-  if (!listed.includes(slug)) warnings.push(`${slug} is not in index.json yet, so it is not in the gallery`);
+  if (!listed.includes(slug))
+    warnings.push(
+      `${slug} is not in index.json yet, so it is not in the gallery`,
+    );
 }
 
 for (const slug of slugs) {
@@ -2651,7 +3312,7 @@ for (const slug of slugs) {
   const content = readJson(`${dir}/content.json`);
   if (!config || !content) continue;
 
-  for (const key of ['title', 'summary', 'bounds', 'eras']) {
+  for (const key of ["title", "summary", "bounds", "eras"]) {
     if (!config[key]) errors.push(`${dir}/map.json: needs "${key}"`);
   }
   if (!config.bounds) continue;
@@ -2669,15 +3330,20 @@ for (const slug of slugs) {
   checkStory(slug, readJson(`${dir}/story.json`), features, config.bounds);
 
   for (const id of ids) {
-    if (!content[id]?.description) warnings.push(`${slug} "${id}": no description yet`);
-    if (!content[id]?.sources?.length) warnings.push(`${slug} "${id}": no sources yet`);
+    if (!content[id]?.description)
+      warnings.push(`${slug} "${id}": no description yet`);
+    if (!content[id]?.sources?.length)
+      warnings.push(`${slug} "${id}": no sources yet`);
   }
   for (const [id, { images = [] }] of Object.entries(content)) {
-    if (!ids.has(id)) errors.push(`${slug}/content.json: "${id}" matches no feature`);
+    if (!ids.has(id))
+      errors.push(`${slug}/content.json: "${id}" matches no feature`);
     for (const image of images) {
-      if (!existsSync(`${dir}/images/${image.file}`)) errors.push(`${slug} "${id}": missing photo ${image.file}`);
-      for (const key of ['caption', 'type', 'credit', 'license']) {
-        if (!image[key]) errors.push(`${slug} "${id}": photo ${image.file} needs "${key}"`);
+      if (!existsSync(`${dir}/images/${image.file}`))
+        errors.push(`${slug} "${id}": missing photo ${image.file}`);
+      for (const key of ["caption", "type", "credit", "license"]) {
+        if (!image[key])
+          errors.push(`${slug} "${id}": photo ${image.file} needs "${key}"`);
       }
     }
   }
@@ -2685,7 +3351,9 @@ for (const slug of slugs) {
 
 warnings.forEach((w) => console.warn(`Warning: ${w}`));
 errors.forEach((e) => console.error(`Error: ${e}`));
-console.log(`Checked ${slugs.length} map(s): ${errors.length} error(s), ${warnings.length} warning(s)`);
+console.log(
+  `Checked ${slugs.length} map(s): ${errors.length} error(s), ${warnings.length} warning(s)`,
+);
 process.exit(errors.length ? 1 : 0);
 ```
 
@@ -2762,33 +3430,33 @@ Write your list as a table like the Prague one below, and keep it in your map fo
 
 The dates are **leads from general knowledge and need checking** against your sources.
 
-| Feature | Shape | Kind | Date to check |
-|---|---|---|---|
-| Prague Castle | Polygon | Place | c. 880 |
-| Vyšehrad | Polygon | Place | 10th century |
-| St Vitus: rotunda, basilica, cathedral | Point or polygon | Place, 3 phases | c. 930, 1060, 1344–1929 |
-| Judith Bridge | Line | Place | c. 1170 – 1342 |
-| Old Town | Polygon | Place | 1230s |
-| Old Town walls | Line | Place | 13th century |
-| Malá Strana (Lesser Town) | Polygon | Place | 1257 |
-| Old-New Synagogue | Point | Place | c. 1270 |
-| Hradčany | Polygon | Place | c. 1320 |
-| Old Town Hall and Astronomical Clock | Point | Place | 1338, 1410 |
-| New Town | Polygon | Place | 1348 |
-| Charles University | Point | Place | 1348 |
-| Charles Bridge | Line | Place | 1357 |
-| First Defenestration | Point | Event | 1419 |
-| Second Defenestration | Point | Event | 1618 |
-| Old Town Square executions | Point | Event | 1621 |
-| St Nicholas Church, Malá Strana | Point | Place | 1704–1755 |
-| Four towns united as one city | Polygon | Event | 1784 |
-| National Theatre | Point | Place | 1881, reopened 1883 after a fire |
-| Clearance of the Jewish Quarter | Polygon | Event | From 1893 |
-| Czechoslovak independence, Wenceslas Square | Point | Event | 1918 |
-| Prague Uprising | Point | Event | 1945 |
-| Stalin Monument, Letná | Point | Place | 1955–1962 |
-| Warsaw Pact invasion | Point | Event | 1968 |
-| Velvet Revolution | Point or line | Event | 1989 |
+| Feature                                     | Shape            | Kind            | Date to check                    |
+| ------------------------------------------- | ---------------- | --------------- | -------------------------------- |
+| Prague Castle                               | Polygon          | Place           | c. 880                           |
+| Vyšehrad                                    | Polygon          | Place           | 10th century                     |
+| St Vitus: rotunda, basilica, cathedral      | Point or polygon | Place, 3 phases | c. 930, 1060, 1344–1929          |
+| Judith Bridge                               | Line             | Place           | c. 1170 – 1342                   |
+| Old Town                                    | Polygon          | Place           | 1230s                            |
+| Old Town walls                              | Line             | Place           | 13th century                     |
+| Malá Strana (Lesser Town)                   | Polygon          | Place           | 1257                             |
+| Old-New Synagogue                           | Point            | Place           | c. 1270                          |
+| Hradčany                                    | Polygon          | Place           | c. 1320                          |
+| Old Town Hall and Astronomical Clock        | Point            | Place           | 1338, 1410                       |
+| New Town                                    | Polygon          | Place           | 1348                             |
+| Charles University                          | Point            | Place           | 1348                             |
+| Charles Bridge                              | Line             | Place           | 1357                             |
+| First Defenestration                        | Point            | Event           | 1419                             |
+| Second Defenestration                       | Point            | Event           | 1618                             |
+| Old Town Square executions                  | Point            | Event           | 1621                             |
+| St Nicholas Church, Malá Strana             | Point            | Place           | 1704–1755                        |
+| Four towns united as one city               | Polygon          | Event           | 1784                             |
+| National Theatre                            | Point            | Place           | 1881, reopened 1883 after a fire |
+| Clearance of the Jewish Quarter             | Polygon          | Event           | From 1893                        |
+| Czechoslovak independence, Wenceslas Square | Point            | Event           | 1918                             |
+| Prague Uprising                             | Point            | Event           | 1945                             |
+| Stalin Monument, Letná                      | Point            | Place           | 1955–1962                        |
+| Warsaw Pact invasion                        | Point            | Event           | 1968                             |
+| Velvet Revolution                           | Point or line    | Event           | 1989                             |
 
 Two strong candidates lie outside the current Prague area: the Battle of White Mountain (1620) and the attack on Heydrich (1942). To include them, make `bounds` larger in `map.json`.
 
@@ -2816,14 +3484,14 @@ For each feature, record what it is, why it matters, its dates, what a visitor s
 
 This matters because you plan to sell the app. The rules are the same for every map.
 
-| Source | Can you trace it? |
-|---|---|
-| **Government open data** with a license that allows commercial use, such as CC BY | **Yes.** Credit it as its license requires. For Prague, the [city Geoportal](https://geoportalpraha.cz/en/data-and-services/open-data) is CC BY 4.0: credit "data base © IPR Praha" |
-| **Old printed maps** | Usually fine if the map itself is out of copyright. Check the terms of the library that scanned it |
-| **Esri basemaps in ArcGIS Pro**, such as World Imagery | **Check first.** Esri says World Imagery [may be used for data collection and editing](https://community.esri.com/t5/imagery-and-remote-sensing/arcgis-online-basemap-imagery-licensing/m-p/257788), but what you may do with the result depends on your license and Esri's terms. Esri's [terms summary](https://www.esri.com/content/dam/arcgisonline/docs/tou_summary.pdf) also limits commercial use of Living Atlas content. Ask Esri before relying on it for a product you sell |
-| **Mapbox maps and satellite** | **No.** The [Product Terms](https://www.mapbox.com/legal/product-terms) (section 1.6) allow tracing satellite imagery only for non-commercial use or for OpenStreetMap |
-| **Google Maps or Google Earth** | Assume no |
-| **OpenStreetMap** | Possible, but its license requires credit and can require you to share your resulting data under the same license. Avoid copying shapes from it unless you accept that |
+| Source                                                                            | Can you trace it?                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Government open data** with a license that allows commercial use, such as CC BY | **Yes.** Credit it as its license requires. For Prague, the [city Geoportal](https://geoportalpraha.cz/en/data-and-services/open-data) is CC BY 4.0: credit "data base © IPR Praha"                                                                                                                                                                                                                                                                                                    |
+| **Old printed maps**                                                              | Usually fine if the map itself is out of copyright. Check the terms of the library that scanned it                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Esri basemaps in ArcGIS Pro**, such as World Imagery                            | **Check first.** Esri says World Imagery [may be used for data collection and editing](https://community.esri.com/t5/imagery-and-remote-sensing/arcgis-online-basemap-imagery-licensing/m-p/257788), but what you may do with the result depends on your license and Esri's terms. Esri's [terms summary](https://www.esri.com/content/dam/arcgisonline/docs/tou_summary.pdf) also limits commercial use of Living Atlas content. Ask Esri before relying on it for a product you sell |
+| **Mapbox maps and satellite**                                                     | **No.** The [Product Terms](https://www.mapbox.com/legal/product-terms) (section 1.6) allow tracing satellite imagery only for non-commercial use or for OpenStreetMap                                                                                                                                                                                                                                                                                                                 |
+| **Google Maps or Google Earth**                                                   | Assume no                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| **OpenStreetMap**                                                                 | Possible, but its license requires credit and can require you to share your resulting data under the same license. Avoid copying shapes from it unless you accept that                                                                                                                                                                                                                                                                                                                 |
 
 **Person B:** search for your area's government open data or geoportal, and check its license allows commercial use. In the United States, for example, USGS historical topographic maps are public domain.
 
@@ -2833,11 +3501,11 @@ You can still **display** Mapbox basemaps under your shapes in the app. The limi
 
 The app reads GeoJSON files, but ArcGIS Pro edits best in a **file geodatabase**. So each map has both:
 
-| | Geodatabase (`prague.gdb`) | GeoJSON files (`points.geojson` and so on) |
-|---|---|---|
-| Where | `C:\projects\gis\`, **outside** the repository | Your map folder, inside the repository |
-| Used by | ArcGIS Pro, for editing | The app, and GitHub |
-| Backed up | Rebuild it any time from the GeoJSON files | On GitHub |
+|           | Geodatabase (`prague.gdb`)                     | GeoJSON files (`points.geojson` and so on) |
+| --------- | ---------------------------------------------- | ------------------------------------------ |
+| Where     | `C:\projects\gis\`, **outside** the repository | Your map folder, inside the repository     |
+| Used by   | ArcGIS Pro, for editing                        | The app, and GitHub                        |
+| Backed up | Rebuild it any time from the GeoJSON files     | On GitHub                                  |
 
 You edit in the geodatabase, then run a script that saves your edits into the GeoJSON files. **The GeoJSON files on GitHub are the official copy.** The geodatabase stays outside the repository because Git can't store it well.
 
@@ -3151,21 +3819,21 @@ Don't build these yet. They are here so today's choices don't block them.
 
 Every new map follows Steps 11 and 21–25 for its own folder. No app code needs to change.
 
-| When this happens | Consider |
-|---|---|
-| The start page has more than about 10 maps | Search, regions, and a world map as the start page |
-| Photos make the repository slow | Moving photos to online file storage, such as Cloudflare R2 |
-| People who don't use Git want to contribute | An editing tool and a database such as PostGIS |
-| Visitors want their itinerary on every device | Accounts, so itineraries are saved online instead of in one browser |
-| You want to charge money | Accounts and payments, plus a review of the Mapbox terms and all photo licenses |
+| When this happens                             | Consider                                                                        |
+| --------------------------------------------- | ------------------------------------------------------------------------------- |
+| The start page has more than about 10 maps    | Search, regions, and a world map as the start page                              |
+| Photos make the repository slow               | Moving photos to online file storage, such as Cloudflare R2                     |
+| People who don't use Git want to contribute   | An editing tool and a database such as PostGIS                                  |
+| Visitors want their itinerary on every device | Accounts, so itineraries are saved online instead of in one browser             |
+| You want to charge money                      | Accounts and payments, plus a review of the Mapbox terms and all photo licenses |
 
 ### Mobile app
 
-| Option | Good | Less good |
-|---|---|---|
-| **Installable website** | Almost no extra work | Not in the app stores |
-| **Capacitor** (wraps this web app) | Reuses nearly all the code, and gets into the app stores | Offline maps are limited |
-| **React Native** with Mapbox's mobile maps | Best performance and proper offline maps | The screens must be rebuilt |
+| Option                                     | Good                                                     | Less good                   |
+| ------------------------------------------ | -------------------------------------------------------- | --------------------------- |
+| **Installable website**                    | Almost no extra work                                     | Not in the app stores       |
+| **Capacitor** (wraps this web app)         | Reuses nearly all the code, and gets into the app stores | Offline maps are limited    |
+| **React Native** with Mapbox's mobile maps | Best performance and proper offline maps                 | The screens must be rebuilt |
 
 A sensible order is to make the website work well on phones, then try Capacitor. Move to React Native only if travelers need offline maps, which is likely for a travel app because of roaming costs. Your map data and date logic carry over in every case. Mapbox's mobile map kits are priced separately, with [25,000 free monthly users](https://www.mapbox.com/pricing/).
 
@@ -3175,66 +3843,66 @@ A sensible order is to make the website work well on phones, then try Capacitor.
 
 ### Commands
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Runs the app on your computer at `http://localhost:5173` |
-| `npm run validate` | Checks the map data |
-| `npm run check` | Runs every check. Use before each pull request |
+| Command                                        | What it does                                             |
+| ---------------------------------------------- | -------------------------------------------------------- |
+| `npm run dev`                                  | Runs the app on your computer at `http://localhost:5173` |
+| `npm run validate`                             | Checks the map data                                      |
+| `npm run check`                                | Runs every check. Use before each pull request           |
 | `propy scripts/arcgis/export_geojson.py <map>` | Saves your ArcGIS Pro edits into the map files (Step 23) |
-| `npx prettier --write src scripts` | Tidies code formatting |
-| `git status` | Shows what you have changed |
-| `git log --oneline` | Shows the history of changes |
-| `git stash`, `git stash pop` | Sets unfinished changes aside, then brings them back |
+| `npx prettier --write src scripts`             | Tidies code formatting                                   |
+| `git status`                                   | Shows what you have changed                              |
+| `git log --oneline`                            | Shows the history of changes                             |
+| `git stash`, `git stash pop`                   | Sets unfinished changes aside, then brings them back     |
 
 ### Common problems
 
-| Problem | Likely cause |
-|---|---|
-| Blank map | Token missing, or `npm run dev` not restarted after changing `.env.local` |
-| "missing or is not valid JSON" | A misspelled file name, or a missing or extra comma |
-| Your map isn't on the start page | It isn't in `index.json` yet. Open it at `/maps/<map-name>` |
-| Feature doesn't appear in chronology mode | It ended before the year shown, or it is an event in a year with no story step. Exploration mode shows everything |
-| Two features sit on top of each other | Phases of one place share a spot. The popup's "Also here" lets you switch between them |
-| The story pane shows the wrong text for a year | A year in `story.json` is wrong, or the steps are out of order. Run `npm run validate` |
-| The itinerary is empty on another computer or browser | It is saved in each browser separately. That is expected until there are accounts |
-| The map doesn't move at a story step | The step has no `focus` or `camera`. Run `npm run validate` |
-| **Listen** makes no sound | Check the device's volume and silent mode. The voice comes from the device, and some phones mute it in silent mode |
-| No **Listen** button | The feature has no description yet, or the browser can't speak |
-| **Show my location** does nothing on a phone | Location only works on `https://` sites. Test it on the live site, not by opening your computer's dev server on the phone |
-| Your ArcGIS edits don't show in the app | The edits weren't saved in ArcGIS Pro, or the export script wasn't run |
-| Feature appears in the ocean | Longitude and latitude are swapped |
-| Popup says "No description yet" | The `id` in `content.json` doesn't match the feature |
-| Checker says a year must be a whole number | A year was saved as text. Remove the quotation marks around it, or rebuild the geodatabase with `setup_gdb.py`, which makes years number fields |
-| You don't see the other person's work | Run `git checkout main` and `git pull` |
+| Problem                                               | Likely cause                                                                                                                                    |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Blank map                                             | Token missing, or `npm run dev` not restarted after changing `.env.local`                                                                       |
+| "missing or is not valid JSON"                        | A misspelled file name, or a missing or extra comma                                                                                             |
+| Your map isn't on the start page                      | It isn't in `index.json` yet. Open it at `/maps/<map-name>`                                                                                     |
+| Feature doesn't appear in chronology mode             | It ended before the year shown, or it is an event in a year with no story step. Exploration mode shows everything                               |
+| Two features sit on top of each other                 | Phases of one place share a spot. The popup's "Also here" lets you switch between them                                                          |
+| The story pane shows the wrong text for a year        | A year in `story.json` is wrong, or the steps are out of order. Run `npm run validate`                                                          |
+| The itinerary is empty on another computer or browser | It is saved in each browser separately. That is expected until there are accounts                                                               |
+| The map doesn't move at a story step                  | The step has no `focus` or `camera`. Run `npm run validate`                                                                                     |
+| **Listen** makes no sound                             | Check the device's volume and silent mode. The voice comes from the device, and some phones mute it in silent mode                              |
+| No **Listen** button                                  | The feature has no description yet, or the browser can't speak                                                                                  |
+| **Show my location** does nothing on a phone          | Location only works on `https://` sites. Test it on the live site, not by opening your computer's dev server on the phone                       |
+| Your ArcGIS edits don't show in the app               | The edits weren't saved in ArcGIS Pro, or the export script wasn't run                                                                          |
+| Feature appears in the ocean                          | Longitude and latitude are swapped                                                                                                              |
+| Popup says "No description yet"                       | The `id` in `content.json` doesn't match the feature                                                                                            |
+| Checker says a year must be a whole number            | A year was saved as text. Remove the quotation marks around it, or rebuild the geodatabase with `setup_gdb.py`, which makes years number fields |
+| You don't see the other person's work                 | Run `git checkout main` and `git pull`                                                                                                          |
 
 ### Main technical choices
 
-| Choice | Why |
-|---|---|
-| **Vite** to create and run the React app | Create React App, used in the Red Mountain plan, has been retired |
-| **Mapbox GL JS** with **react-map-gl** | react-map-gl lets you write map layers as React components |
-| **React Router** | Gives each map its own address, such as `/maps/prague` |
-| **Plain files** for data | GeoJSON and JSON in the repository are enough for many maps. No database needed yet |
-| **JavaScript**, not TypeScript | Less to learn at once. You can switch later |
-| **ArcGIS Pro** for digitizing | You both have it through work. Check that your licenses allow a personal side project. Shapes are edited in a geodatabase and exported to GeoJSON for the app |
-| **Cloudflare** for hosting | Vercel's free plan does not support two people deploying from a private repository |
+| Choice                                   | Why                                                                                                                                                           |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Vite** to create and run the React app | Create React App, used in the Red Mountain plan, has been retired                                                                                             |
+| **Mapbox GL JS** with **react-map-gl**   | react-map-gl lets you write map layers as React components                                                                                                    |
+| **React Router**                         | Gives each map its own address, such as `/maps/prague`                                                                                                        |
+| **Plain files** for data                 | GeoJSON and JSON in the repository are enough for many maps. No database needed yet                                                                           |
+| **JavaScript**, not TypeScript           | Less to learn at once. You can switch later                                                                                                                   |
+| **ArcGIS Pro** for digitizing            | You both have it through work. Check that your licenses allow a personal side project. Shapes are edited in a geodatabase and exported to GeoJSON for the app |
+| **Cloudflare** for hosting               | Vercel's free plan does not support two people deploying from a private repository                                                                            |
 
 ### What changed from the Red Mountain plan
 
-| Red Mountain plan | This plan |
-|---|---|
-| One map, with more added later | Built for many maps from day one, one folder each |
-| Both people working on the same map | Each person builds his own map, and the app is shared |
-| Timeline moves one year at a time | Timeline jumps between years when something changed |
-| Each place has one start and one end | A place can have several phases |
-| Places only | Places **and** events |
-| No way to save places | An itinerary, saved in the visitor's browser |
-| Timeline always on | Exploration mode by default. Chronology mode adds the slider and story |
-| Information only in popups | A story pane that follows the time slider, plus a popup for each feature |
-| QGIS for digitizing | ArcGIS Pro, with scripts to move shapes in and out |
-| Text and photos stored inside GeoJSON | Text and photos in a separate file |
-| One file per theme (towns, mines) | One file per shape type, with a `category` on each feature |
-| Data mistakes found by looking at the map | A checker script finds them |
+| Red Mountain plan                         | This plan                                                                |
+| ----------------------------------------- | ------------------------------------------------------------------------ |
+| One map, with more added later            | Built for many maps from day one, one folder each                        |
+| Both people working on the same map       | Each person builds his own map, and the app is shared                    |
+| Timeline moves one year at a time         | Timeline jumps between years when something changed                      |
+| Each place has one start and one end      | A place can have several phases                                          |
+| Places only                               | Places **and** events                                                    |
+| No way to save places                     | An itinerary, saved in the visitor's browser                             |
+| Timeline always on                        | Exploration mode by default. Chronology mode adds the slider and story   |
+| Information only in popups                | A story pane that follows the time slider, plus a popup for each feature |
+| QGIS for digitizing                       | ArcGIS Pro, with scripts to move shapes in and out                       |
+| Text and photos stored inside GeoJSON     | Text and photos in a separate file                                       |
+| One file per theme (towns, mines)         | One file per shape type, with a `category` on each feature               |
+| Data mistakes found by looking at the map | A checker script finds them                                              |
 
 ### Documentation
 
@@ -3250,22 +3918,23 @@ Node 22 · Vite 8.4 · React 19.3 · mapbox-gl 3.37 · react-map-gl 8.1 · react
 
 # Decision log
 
-| Date | Decision | Why |
-|---|---|---|
-| 2026-12-20 | Prague replaces Red Mountain as the first map | |
-| 2026-12-20 | One shared repository, one folder per map | Both maps use the same app and data format, with little overlap in daily work |
-| 2026-12-20 | Vite instead of Create React App | Create React App has been retired |
-| 2026-12-20 | Timeline steps through years of change, not every year | Prague covers 1,100 years |
-| 2026-12-20 | Trace only from open data or out-of-copyright maps, not Mapbox | Mapbox terms don't allow tracing for a commercial product |
-| 2026-12-20 | Cloudflare for hosting | Free, and works with two people and a private repository |
-| 2026-12-21 | Add CLAUDE.md as a project briefing, not a change log | Claude Code reads it automatically. Git already records every small change |
-| 2026-12-21 | Plan organized by person: Person A builds Prague and the shared app, Person B builds the second map | Each person can follow his own checklist |
-| 2026-12-21 | The data checker checks every map folder, listed or not | Unfinished maps get checked before they go on the start page |
-| 2026-12-21 | A story pane, driven by `story.json`, tells the history year by year. The slider stops only at the story's years. Popups open only when clicked | The history reads as a narrative, and the map follows it |
-| 2026-12-21 | ArcGIS Pro instead of QGIS, with one geodatabase per map kept outside the repository | You both have ArcGIS Pro. The GeoJSON files on GitHub stay the shared copy |
-| 2026-12-22 | Stay with ArcGIS Pro (Person A has a Basic license through work) | Familiarity. QGIS remains an option for anyone without a suitable license, since the app only reads GeoJSON |
-| 2026-12-22 | Itinerary: added from popups, shown in a panel, optional map filter, saved in the browser | Visitors can plan what to see. No accounts needed yet |
-| 2026-12-22 | Two modes: exploration (all features, no slider, the default) and chronology (slider and story pane) | Visitors can explore freely, and choose the guided history when they want it |
-| 2026-12-22 | Each story step can set its view with `focus` (automatic fit) and `camera` (exact center, zoom, bearing, pitch). The map flies there but never locks | Each moment of the story is shown where it happened, and visitors stay free to explore |
-| 2026-12-22 | Show the visitor's GPS location on request. It never leaves their browser | Helps people on the spot follow their itinerary |
-| 2026-12-24 | A **Listen** button in popups reads the text aloud with the device's own voice | Turns the map into a tour guide. No recordings or extra cost |
+| Date       | Decision                                                                                                                                             | Why                                                                                                         |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| 2026-12-20 | Prague replaces Red Mountain as the first map                                                                                                        |                                                                                                             |
+| 2026-12-20 | One shared repository, one folder per map                                                                                                            | Both maps use the same app and data format, with little overlap in daily work                               |
+| 2026-12-20 | Vite instead of Create React App                                                                                                                     | Create React App has been retired                                                                           |
+| 2026-12-20 | Timeline steps through years of change, not every year                                                                                               | Prague covers 1,100 years                                                                                   |
+| 2026-12-20 | Trace only from open data or out-of-copyright maps, not Mapbox                                                                                       | Mapbox terms don't allow tracing for a commercial product                                                   |
+| 2026-12-20 | Cloudflare for hosting                                                                                                                               | Free, and works with two people and a private repository                                                    |
+| 2026-12-21 | Add CLAUDE.md as a project briefing, not a change log                                                                                                | Claude Code reads it automatically. Git already records every small change                                  |
+| 2026-12-21 | Plan organized by person: Person A builds Prague and the shared app, Person B builds the second map                                                  | Each person can follow his own checklist                                                                    |
+| 2026-12-21 | The data checker checks every map folder, listed or not                                                                                              | Unfinished maps get checked before they go on the start page                                                |
+| 2026-12-21 | A story pane, driven by `story.json`, tells the history year by year. The slider stops only at the story's years. Popups open only when clicked      | The history reads as a narrative, and the map follows it                                                    |
+| 2026-12-21 | ArcGIS Pro instead of QGIS, with one geodatabase per map kept outside the repository                                                                 | You both have ArcGIS Pro. The GeoJSON files on GitHub stay the shared copy                                  |
+| 2026-12-22 | Stay with ArcGIS Pro (Person A has a Basic license through work)                                                                                     | Familiarity. QGIS remains an option for anyone without a suitable license, since the app only reads GeoJSON |
+| 2026-12-22 | Itinerary: added from popups, shown in a panel, optional map filter, saved in the browser                                                            | Visitors can plan what to see. No accounts needed yet                                                       |
+| 2026-12-22 | Two modes: exploration (all features, no slider, the default) and chronology (slider and story pane)                                                 | Visitors can explore freely, and choose the guided history when they want it                                |
+| 2026-12-22 | Each story step can set its view with `focus` (automatic fit) and `camera` (exact center, zoom, bearing, pitch). The map flies there but never locks | Each moment of the story is shown where it happened, and visitors stay free to explore                      |
+| 2026-12-22 | Show the visitor's GPS location on request. It never leaves their browser                                                                            | Helps people on the spot follow their itinerary                                                             |
+| 2026-12-24 | A **Listen** button in popups reads the text aloud with the device's own voice                                                                       | Turns the map into a tour guide. No recordings or extra cost                                                |
+| 2026-12-24 | Person B decided on a location for their map (Split, Croatia)                                                                                        |

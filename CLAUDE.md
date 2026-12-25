@@ -10,7 +10,7 @@ History Maps is a travel app for people who love history. Each map shows the his
 
 - **Team:** two brothers on separate computers. `PLAN.md` calls them Person A and Person B.
   - **Person A** owns the repository, builds the Prague map (`public/maps/prague/`) and leads the shared app.
-  - **Person B** builds the second map (_place not chosen yet_) and reviews changes to the shared app.
+  - **Person B** builds the second map of Split and reviews changes to the shared app.
 - Each person builds his own map at the same time. Both maps use the same app code.
 - **Goal:** a public web app first. Mobile apps later (see "Later" in `PLAN.md`).
 - **Experience level:** we are learning React, Git and web development as we go. Explain new ideas in plain language, give complete commands, and say which folder to run them in.
@@ -19,10 +19,10 @@ History Maps is a travel app for people who love history. Each map shows the his
 
 Update this section when the work shifts.
 
-| Person | Working on | Branch |
-|---|---|---|
-| Person A | Part 1: setting up the project | |
-| Person B | Choosing a place and researching it | |
+| Person   | Working on | Branch |
+| -------- | ---------- | ------ |
+| Person A | Part 2     |        |
+| Person B | Part 2     |        |
 
 ## Tech stack
 
@@ -47,12 +47,14 @@ Vite, React (JavaScript, not TypeScript), Mapbox GL JS through `react-map-gl/map
 ## Rules
 
 **Working together**
+
 - Never commit to `main` directly. Use a branch and a pull request.
 - Branch names start with `prague/`, `<map-name>/`, `app/`, `plan/` or `fix/`.
 - A map folder belongs to the person building that map, who merges his own changes to it. Changes in `src/`, `scripts/` or `categories.js` affect every map, so the other person reviews them first.
 - Keep each pull request to one piece of work. Don't mix map data and app code.
 
 **Map data** (full format in `PLAN.md`, Step 10)
+
 - Coordinates are longitude first, then latitude.
 - A feature's `id` never changes once created, because `content.json` is keyed on it.
 - Places that changed over time get one feature per phase, sharing a `placeId`.
@@ -68,6 +70,7 @@ Vite, React (JavaScript, not TypeScript), Mapbox GL JS through `react-map-gl/map
 - Never trace shapes from Mapbox or Google imagery. Check Esri's terms before tracing Esri basemaps. Trace from Prague Geoportal open data (credit "data base © IPR Praha") or out-of-copyright maps.
 
 **Code**
+
 - Keep the app working for every map. Nothing in `src/` may mention a specific map.
 - Don't add a package without agreeing on it first.
 - Keep the Mapbox logo and attribution visible.
