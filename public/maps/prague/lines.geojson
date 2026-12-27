@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [14.4078, 50.0872],
+          [14.4137, 50.0864]
+        ]
+      },
+      "properties": {
+        "id": "judith-bridge",
+        "placeId": "charles-bridge",
+        "name": "Judith Bridge",
+        "kind": "place",
+        "category": "infrastructure",
+        "startYear": 1170,
+        "endYear": 1342,
+        "dateLabel": "c. 1170 – 1342"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [14.4076, 50.087],
+          [14.4137, 50.0861]
+        ]
+      },
+      "properties": {
+        "id": "charles-bridge",
+        "placeId": "charles-bridge",
+        "name": "Charles Bridge",
+        "kind": "place",
+        "category": "infrastructure",
+        "startYear": 1357,
+        "endYear": null,
+        "dateLabel": "Begun 1357"
+      }
+    }
+  ]
+}

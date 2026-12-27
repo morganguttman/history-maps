@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.4005, 50.0909] },
+      "properties": {
+        "id": "st-vitus-rotunda",
+        "placeId": "st-vitus",
+        "name": "Rotunda of St Vitus",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 930,
+        "endYear": 1060,
+        "dateLabel": "c. 930 – 1060"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.4005, 50.0909] },
+      "properties": {
+        "id": "st-vitus-basilica",
+        "placeId": "st-vitus",
+        "name": "Basilica of St Vitus",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 1060,
+        "endYear": 1344,
+        "dateLabel": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.4005, 50.0909] },
+      "properties": {
+        "id": "st-vitus-cathedral",
+        "placeId": "st-vitus",
+        "name": "St Vitus Cathedral",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 1344,
+        "endYear": null,
+        "dateLabel": "Begun 1344, completed 1929"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.4022, 50.0903] },
+      "properties": {
+        "id": "second-defenestration",
+        "placeId": null,
+        "name": "Defenestration of Prague",
+        "kind": "event",
+        "category": "event",
+        "startYear": 1618,
+        "endYear": null,
+        "dateLabel": "23 May 1618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [14.4185, 50.0818] },
+      "properties": {
+        "id": "velvet-revolution",
+        "placeId": null,
+        "name": "Velvet Revolution begins",
+        "kind": "event",
+        "category": "event",
+        "startYear": 1989,
+        "endYear": null,
+        "dateLabel": "17 November 1989"
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "intro": {
+    "title": "Prague through eleven centuries",
+    "text": [
+      "Prague grew from a fortified hill above the Vltava into four separate towns, which were joined into one city in 1784.",
+      "Starter text: rewrite this introduction once the research is done."
+    ],
+    "camera": null
+  },
+  "steps": [
+    {
+      "year": 880,
+      "dateLabel": "c. 880",
+      "title": "A fortified seat above the river",
+      "text": [
+        "Prince Bořivoj of the Přemyslid family builds a fortified settlement on the hill above the Vltava. It grows into Prague Castle, the seat of Bohemian rulers for the next thousand years."
+      ],
+      "focus": ["prague-castle"],
+      "camera": null
+    },
+    {
+      "year": 930,
+      "dateLabel": "c. 930",
+      "title": "A round church at the castle",
+      "text": [
+        "Prince Wenceslas builds a rotunda dedicated to St Vitus inside Prague Castle. It is the first church on the site where the cathedral stands today."
+      ],
+      "focus": ["st-vitus-rotunda"],
+      "camera": null
+    },
+    {
+      "year": 1060,
+      "dateLabel": null,
+      "title": "A larger basilica",
+      "text": [
+        "Prince Spytihněv II replaces the rotunda with a bigger Romanesque basilica."
+      ],
+      "focus": ["st-vitus-basilica"],
+      "camera": null
+    },
+    {
+      "year": 1170,
+      "dateLabel": "c. 1170",
+      "title": "The first stone bridge",
+      "text": [
+        "The Judith Bridge, named after Queen Judith, links the castle side of the river with the settlements on the other bank. It is one of the first stone bridges in Central Europe."
+      ],
+      "focus": ["judith-bridge"],
+      "camera": null
+    },
+    {
+      "year": 1230,
+      "dateLabel": "c. 1230",
+      "title": "The Old Town becomes a town",
+      "text": [
+        "The settlement on the right bank of the river receives town privileges. Its market square becomes the heart of the city."
+      ],
+      "focus": ["old-town"],
+      "camera": null
+    },
+    {
+      "year": 1342,
+      "dateLabel": null,
+      "title": "A flood destroys the bridge",
+      "text": [
+        "Floodwater and ice bring down the Judith Bridge. Prague is left without a stone bridge for fifteen years."
+      ],
+      "focus": [],
+      "camera": {
+        "center": [14.4107, 50.0867],
+        "zoom": 15.5
+      }
+    },
+    {
+      "year": 1344,
+      "dateLabel": null,
+      "title": "Work begins on a Gothic cathedral",
+      "text": [
+        "Prague becomes the seat of an archbishop, and the foundation stone of a new Gothic cathedral is laid where the basilica stood.",
+        "Its first architect, Matthias of Arras, comes from France. The cathedral will not be finished until 1929."
+      ],
+      "focus": ["st-vitus-cathedral"],
+      "camera": null
+    },
+    {
+      "year": 1357,
+      "dateLabel": null,
+      "title": "Charles IV starts a new bridge",
+      "text": [
+        "Charles IV lays the foundation stone of a new stone bridge near the site of the old one. Today it is known as the Charles Bridge."
+      ],
+      "focus": ["charles-bridge"],
+      "camera": null
+    },
+    {
+      "year": 1618,
+      "dateLabel": "23 May 1618",
+      "title": "The Defenestration of Prague",
+      "text": [
+        "Protestant nobles, angry at the Catholic Habsburg rulers, throw two royal governors and their secretary out of a window at Prague Castle. All three survive the fall.",
+        "The revolt that follows helps start the Thirty Years' War."
+      ],
+      "focus": ["prague-castle"],
+      "camera": {
+        "zoom": 16,
+        "bearing": -20,
+        "pitch": 45
+      }
+    },
+    {
+      "year": 1989,
+      "dateLabel": "17 November 1989",
+      "title": "The Velvet Revolution",
+      "text": [
+        "Police break up a student march in Prague. Within weeks, mass protests bring communist rule in Czechoslovakia to an end."
+      ],
+      "focus": ["velvet-revolution"],
+      "camera": null
+    }
+  ]
+}
