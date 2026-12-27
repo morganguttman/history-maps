@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [14.3935, 50.0905],
+            [14.3955, 50.0918],
+            [14.4035, 50.0922],
+            [14.406, 50.0905],
+            [14.403, 50.0893],
+            [14.396, 50.0895],
+            [14.3935, 50.0905]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "prague-castle",
+        "placeId": null,
+        "name": "Prague Castle",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 880,
+        "endYear": null,
+        "dateLabel": "Founded c. 880"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [14.4137, 50.0861],
+            [14.4135, 50.0815],
+            [14.4241, 50.0838],
+            [14.4285, 50.0875],
+            [14.4268, 50.0925],
+            [14.42, 50.092],
+            [14.4155, 50.09],
+            [14.4137, 50.0861]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "old-town",
+        "placeId": null,
+        "name": "Old Town (Staré Město)",
+        "kind": "place",
+        "category": "district",
+        "startYear": 1230,
+        "endYear": null,
+        "dateLabel": "Town privileges c. 1230"
+      }
+    }
+  ]
+}

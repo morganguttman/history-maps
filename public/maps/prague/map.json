@@ -1,0 +1,35 @@
+{
+  "title": "Prague",
+  "summary": "Eleven centuries of Prague, from the first castle to the Velvet Revolution.",
+  "bounds": [14.385, 50.06, 14.45, 50.105],
+  "eras": [
+    { "label": "Early settlement", "startYear": 800, "endYear": 1230 },
+    { "label": "Medieval towns", "startYear": 1230, "endYear": 1346 },
+    {
+      "label": "Charles IV and the Gothic city",
+      "startYear": 1346,
+      "endYear": 1419
+    },
+    { "label": "Hussites to Habsburgs", "startYear": 1419, "endYear": 1620 },
+    {
+      "label": "Baroque and Enlightenment",
+      "startYear": 1620,
+      "endYear": 1848
+    },
+    {
+      "label": "Industry and national revival",
+      "startYear": 1848,
+      "endYear": 1918
+    },
+    {
+      "label": "Republic, war and communism",
+      "startYear": 1918,
+      "endYear": 1989
+    },
+    {
+      "label": "After the Velvet Revolution",
+      "startYear": 1989,
+      "endYear": 2100
+    }
+  ]
+}
