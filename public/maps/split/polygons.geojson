@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [16.43865, 43.50772],
+            [16.44076, 43.50716],
+            [16.44163, 43.50899],
+            [16.4396, 43.50953],
+            [16.43865, 43.50772]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "diocletians-palace",
+        "placeId": "split-core",
+        "name": "Diocletian's Palace",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 295,
+        "endYear": 650,
+        "dateLabel": "Begun c. 295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [16.43865, 43.50772],
+            [16.44076, 43.50716],
+            [16.44163, 43.50899],
+            [16.4396, 43.50953],
+            [16.43865, 43.50772]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "spalatum",
+        "placeId": "split-core",
+        "name": "Spalatum, the town inside the palace",
+        "kind": "place",
+        "category": "district",
+        "startYear": 650,
+        "endYear": null,
+        "dateLabel": "From the 7th century"
+      }
+    }
+  ]
+}

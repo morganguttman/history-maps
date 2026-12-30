@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [16.43912, 43.50862],
+          [16.4412, 43.50808]
+        ]
+      },
+      "properties": {
+        "id": "decumanus",
+        "placeId": null,
+        "name": "Decumanus (east–west street)",
+        "kind": "place",
+        "category": "infrastructure",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [16.44061, 43.50926],
+          [16.44013, 43.50828]
+        ]
+      },
+      "properties": {
+        "id": "cardo",
+        "placeId": null,
+        "name": "Cardo (north–south street)",
+        "kind": "place",
+        "category": "infrastructure",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Split",
+  "summary": "From a Greek trading colony to a Roman emperor's palace that became a living city.",
+  "bounds": [
+    16.425,
+    43.502,
+    16.452,
+    43.515
+  ],
+  "eras": [
+    {
+      "label": "Greek and Roman Dalmatia",
+      "startYear": -300,
+      "endYear": 295
+    },
+    {
+      "label": "Diocletian's Palace",
+      "startYear": 295,
+      "endYear": 650
+    },
+    {
+      "label": "Medieval Spalatum",
+      "startYear": 650,
+      "endYear": 1420
+    },
+    {
+      "label": "Venetian rule",
+      "startYear": 1420,
+      "endYear": 1797
+    },
+    {
+      "label": "Austrian rule and national revival",
+      "startYear": 1797,
+      "endYear": 1918
+    },
+    {
+      "label": "Yugoslavia",
+      "startYear": 1918,
+      "endYear": 1991
+    },
+    {
+      "label": "Independent Croatia",
+      "startYear": 1991,
+      "endYear": 2100
+    }
+  ]
+}
