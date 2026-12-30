@@ -21,8 +21,8 @@ Update this section when the work shifts.
 
 | Person   | Working on | Branch |
 | -------- | ---------- | ------ |
-| Person A | Part 2     |        |
-| Person B | Part 2     |        |
+| Person A | Part 3     |        |
+| Person B | Part 3     |        |
 
 ## Tech stack
 

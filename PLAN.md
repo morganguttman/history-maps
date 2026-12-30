@@ -151,10 +151,10 @@ Update these tables in the same pull request as the work.
 
 ### Maps
 
-| Map    | Folder   | Owner    | Stage                   | Features finished |
-| ------ | -------- | -------- | ----------------------- | ----------------- |
-| Prague | `prague` | Person A | Starter folder (Part 2) | 0 of about 25     |
-| Split  | `split`  | Person B | Starter folder (Part 2) |                   |
+| Map    | Folder   | Owner    | Stage  | Features finished |
+| ------ | -------- | -------- | ------ | ----------------- |
+| Prague | `prague` | Person A | Part 3 | 0 of about 25     |
+| Split  | `split`  | Person B | Part 3 |                   |
 
 Stages: Choosing a place → Starter folder (Part 2) → Researching and digitizing (Part 4) → In the gallery (Step 26)
 

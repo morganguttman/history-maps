@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.4379, 43.508]
+      },
+      "properties": {
+        "id": "aspalathos",
+        "placeId": "split-core",
+        "name": "Aspalathos (approximate location)",
+        "kind": "place",
+        "category": "district",
+        "startYear": -200,
+        "endYear": 295,
+        "dateLabel": "Founded 3rd or 2nd century BC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.44061, 43.50926]
+      },
+      "properties": {
+        "id": "golden-gate",
+        "placeId": null,
+        "name": "Golden Gate (north)",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.4412, 43.50808]
+      },
+      "properties": {
+        "id": "silver-gate",
+        "placeId": null,
+        "name": "Silver Gate (east)",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.43912, 43.50862]
+      },
+      "properties": {
+        "id": "iron-gate",
+        "placeId": null,
+        "name": "Iron Gate (west)",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.43971, 43.50744]
+      },
+      "properties": {
+        "id": "bronze-gate",
+        "placeId": null,
+        "name": "Bronze Gate (south)",
+        "kind": "place",
+        "category": "castle",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.44034, 43.50808]
+      },
+      "properties": {
+        "id": "diocletian-mausoleum",
+        "placeId": "mausoleum",
+        "name": "Mausoleum of Diocletian",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 295,
+        "endYear": 650,
+        "dateLabel": "c. 295 – 7th century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.44034, 43.50808]
+      },
+      "properties": {
+        "id": "st-domnius-cathedral",
+        "placeId": "mausoleum",
+        "name": "Cathedral of St Domnius",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 650,
+        "endYear": null,
+        "dateLabel": "Church since the 7th century"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.43957, 43.50834]
+      },
+      "properties": {
+        "id": "temple-of-jupiter",
+        "placeId": null,
+        "name": "Temple of Jupiter",
+        "kind": "place",
+        "category": "religious",
+        "startYear": 295,
+        "endYear": null,
+        "dateLabel": "Built c. 295 – 305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.43984, 43.50772]
+      },
+      "properties": {
+        "id": "death-of-diocletian",
+        "placeId": null,
+        "name": "Death of Diocletian",
+        "kind": "event",
+        "category": "event",
+        "startYear": 312,
+        "endYear": null,
+        "dateLabel": "3 December 311 or 312"
+      }
+    }
+  ]
+}

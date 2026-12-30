@@ -1,0 +1,108 @@
+{
+  "aspalathos": {
+    "description": "Aspalathos was a Greek trading colony founded from Issa, on today's island of Vis. Its exact site and founding date are not known, so this location is approximate.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Split"
+    ],
+    "images": []
+  },
+  "diocletians-palace": {
+    "description": "Diocletian built this walled residence for his retirement. It is a slightly uneven rectangle, about 215 metres long and between 175 and 181 metres wide. Sixteen towers once stood along its landward sides. The sea came right up to its southern wall.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diocletian_Palace",
+      "Ivančica Schrunk and Manuela Studer-Karlen, Spalatum (Split, Spalato): Diocletian's Palace (2012), https://folia.unifr.ch/documents/307072/files/Studer_Spalatum_split_2012.pdf"
+    ],
+    "images": []
+  },
+  "spalatum": {
+    "description": "Refugees from Salona turned the palace into a town. People have lived within its walls ever since, and today homes, shops and restaurants fill the old Roman plan.",
+    "visit": "The old town is open to walk through at any time. Look for Roman stonework built into later houses.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diocletian_Palace",
+      "https://en.wikipedia.org/wiki/History_of_Split"
+    ],
+    "images": []
+  },
+  "golden-gate": {
+    "description": "This was the main landward entrance, facing the road to Salona. Its Roman name was Porta Septemtrionalis, the northern gate. A small church was later built above it, dedicated to Saint Martin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Golden_Gate_(Diocletian%27s_Palace)",
+      "https://visitsplit.com/en/448/diocletian-palace"
+    ],
+    "images": []
+  },
+  "silver-gate": {
+    "description": "The eastern gate faced the road to Epetia, now Stobreč. Damage to a neighbouring church in the Second World War led to a restoration of the gate, finished in 1952.",
+    "visit": "The city's produce market is just outside.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Silver_Gate_(Diocletian%27s_Palace)"
+    ],
+    "images": []
+  },
+  "iron-gate": {
+    "description": "The western gate is the only one of the four that has stayed in use without a break. A relief of the goddess Nike once decorated it. It was removed, and Christians later carved a cross in its place. The church above it gained its bell tower in the 11th century.",
+    "visit": "It opens onto Pjaca, the old town's main square.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iron_Gate_(Diocletian%27s_Palace)"
+    ],
+    "images": []
+  },
+  "bronze-gate": {
+    "description": "The southern gate opened straight onto the sea, so the emperor could arrive by boat. The waterfront promenade outside did not exist then. Ships could tie up against the palace wall.",
+    "visit": "Enter here from the Riva, the seafront promenade, for a direct route up to the cathedral.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bronze_Gate_(Diocletian%27s_Palace)"
+    ],
+    "images": []
+  },
+  "diocletian-mausoleum": {
+    "description": "Diocletian had this eight-sided building made as his own tomb. His body was placed here in a stone coffin. The coffin and his remains later disappeared, and nobody knows what happened to them.",
+    "sources": [
+      "https://pleiades.stoa.org/places/776855891/",
+      "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Domnius"
+    ],
+    "images": []
+  },
+  "st-domnius-cathedral": {
+    "description": "The tomb of an emperor who persecuted Christians became a Christian church in the 7th century. It is among the oldest cathedral buildings in the world still in use. Its name honours Saint Domnius, a bishop of Salona and the patron saint of Split. The bell tower was added in the Middle Ages.",
+    "visit": "Tickets are needed for the cathedral and the bell tower. Check opening times before you go.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cathedral_of_Saint_Domnius",
+      "https://pleiades.stoa.org/places/776855891/"
+    ],
+    "images": []
+  },
+  "temple-of-jupiter": {
+    "description": "This small temple stands across the central courtyard from the mausoleum. It is traditionally linked to Jupiter, the god Diocletian claimed as his protector, though the link is not certain. It was later turned into a baptistery, a place for baptisms, dedicated to Saint John.",
+    "visit": "Look for the statue of John the Baptist by the Croatian sculptor Ivan Meštrović. A ticket is needed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Split",
+      "https://www.hmdb.org/m.asp?m=128213"
+    ],
+    "images": []
+  },
+  "death-of-diocletian": {
+    "description": "Diocletian died in his palace on 3 December, in 311 or 312. Ancient sources disagree about the year. This point marks the southern part of the palace, where his private rooms were, rather than an exact spot.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diocletian",
+      "https://keytoumbria.com/Umbria/Diocletian_%28died_311_AD_%29.html"
+    ],
+    "images": []
+  },
+  "decumanus": {
+    "description": "This street ran between the Iron Gate and the Silver Gate and divided the palace in two. The emperor's rooms and the religious buildings lay to the south.",
+    "visit": "It is still one of the main streets of the old town.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diocletian_Palace"
+    ],
+    "images": []
+  },
+  "cardo": {
+    "description": "This street led from the Golden Gate to the Peristyle, the palace's central courtyard.",
+    "visit": "Follow it south from the Golden Gate to reach the Peristyle.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Diocletian_Palace"
+    ],
+    "images": []
+  }
+}

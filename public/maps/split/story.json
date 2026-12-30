@@ -1,0 +1,87 @@
+{
+  "intro": {
+    "title": "Split: the city inside a palace",
+    "text": [
+      "Most cities have a palace somewhere inside them. In Split, the city grew up inside the palace.",
+      "Greek traders came first. Then a retired Roman emperor built a walled residence beside the bay. Some three centuries later, people escaping the fall of nearby Salona made their homes within its walls, and the place has been lived in ever since.",
+      "DRAFT: rewrite this introduction once the later centuries have been added."
+    ],
+    "camera": null
+  },
+  "steps": [
+    {
+      "year": -200,
+      "dateLabel": "3rd or 2nd century BC",
+      "title": "Greek traders settle by the bay",
+      "text": [
+        "Long before any emperor came here, Greeks set up a colony called Aspalathos on this stretch of coast. They came from Issa, on the island known today as Vis, which was itself a colony of Syracuse in Sicily.",
+        "The settlement traded with the Illyrian peoples of the mainland, mainly the Delmatae. Nobody knows the exact year it was founded, and the point on the map marks only its approximate position."
+      ],
+      "focus": [
+        "aspalathos"
+      ],
+      "camera": {
+        "zoom": 15.5
+      }
+    },
+    {
+      "year": 295,
+      "dateLabel": "c. 295",
+      "title": "An emperor plans his retirement",
+      "text": [
+        "Diocletian, born in or near Salona, orders a great residence on the coast about six kilometres from the city. No record gives the starting date. Around 295 is the usual estimate, soon after he divided power among four rulers, a system known as the Tetrarchy.",
+        "The outline appearing on the map is part villa and part fortress, with towers along its landward walls. Two main streets lead in from its gates. Inside stand a temple and the emperor's own mausoleum."
+      ],
+      "focus": [
+        "diocletians-palace"
+      ],
+      "camera": {
+        "pitch": 45
+      }
+    },
+    {
+      "year": 305,
+      "dateLabel": null,
+      "title": "Diocletian moves in",
+      "text": [
+        "Weakened by illness, Diocletian gives up power on 1 May 305. He is the first Roman emperor to abdicate by choice, and he retires to his new palace, where he is said to have tended a vegetable garden.",
+        "The builders may not have left yet. There are signs that work was still going on while he lived here."
+      ],
+      "focus": [
+        "bronze-gate",
+        "diocletians-palace"
+      ],
+      "camera": null
+    },
+    {
+      "year": 312,
+      "dateLabel": "3 December 311 or 312",
+      "title": "The death of Diocletian",
+      "text": [
+        "Diocletian dies in his palace on 3 December. Ancient sources disagree about the year, and historians usually give 311 or 312. They describe his last years as a time of illness and despair, and whether his death was natural is uncertain.",
+        "He is laid to rest in the mausoleum he had prepared, just off the palace's central courtyard."
+      ],
+      "focus": [
+        "diocletian-mausoleum"
+      ],
+      "camera": {
+        "zoom": 17.5,
+        "pitch": 45
+      }
+    },
+    {
+      "year": 650,
+      "dateLabel": "7th century",
+      "title": "A palace becomes a city",
+      "text": [
+        "Salona, the Roman capital of Dalmatia, falls in the 7th century. The traditional story is that Avars and Slavs sacked it, with dates ranging from about 614 to 639. Some historians now think it declined slowly instead.",
+        "Refugees from Salona move in behind the palace's strong walls, probably around 650. An emperor's residence turns into a town.",
+        "The outline on the map stays the same, but what it contains has changed. Even the mausoleum of Diocletian, who had persecuted Christians, becomes a Christian cathedral."
+      ],
+      "focus": [
+        "spalatum"
+      ],
+      "camera": null
+    }
+  ]
+}
